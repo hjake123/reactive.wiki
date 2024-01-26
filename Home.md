@@ -2,7 +2,9 @@ Welcome to the reactive wiki! This will serve as an out-of-game reference for al
 
 ## Links
 [[Getting Started]]
+
 [[Pack Dev Guide]]
+
 [[Addon Dev Guide]]
 
 If you're a pack dev, be sure to refer to the README for a guide to the config files.
