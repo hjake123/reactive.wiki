@@ -44,4 +44,4 @@ Comparator output follows this formula (but you might be better served by testin
 * Set the signal to 1 if the Crucible is full of water.
 * Add a number from 0 to (world specific; 4 - 12) depending on the amount of total Power.
 * Add (world specific; 1 - 7) if the Crucible is charged.
-* Add a fluctuating amount if the Crucible as an ender rift inside it.
+* Add a fluctuating amount if the Crucible has an ender rift inside it.
