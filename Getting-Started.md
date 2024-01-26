@@ -3,7 +3,7 @@
 2. Craft a Scroll of Transmutation
 3. Click on a Cauldron with the Scroll of Transmutation, making the [[Crucible]]
 4. Fill the Crucible with Water using a bucket or similar Forge fluid compatible item
-5. Drop items into the Crucible to redeem their Power (if you want guidance, check the client config for a setting that will help)
+5. Drop items into the Crucible to redeem their [[Power|Powers]] (if you want guidance, check the client config for a setting that will help)
 6. Use Powers to perform Transmutation recipes, and be wary of [[Reactions]]
 7. Create a [[Volt Cell]] to put under the Crucible
 8. Investigate [[Objects of Study|Special Case Guide]] to advance
