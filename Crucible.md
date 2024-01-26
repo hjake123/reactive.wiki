@@ -10,7 +10,12 @@ Before the Crucible is useful, it must be filled with water. This can be done us
 
 Item entities inside the Crucible are periodically checked and processed. If you don't want to throw items in manually, any kind of automatic insertion (e.g. Hoppers) will drop items as entities inside the Crucible for you. If the item matches any of the ```'power'_sources``` tags, it will be dissolved and a small amount of the corresponding power will be added to the Crucible. Associations between items and these tags are not shown in game unless you enable the ```showPowerSources``` client config option.
 
-The amount of Power for each item is world-specific, but falls within one of two ranges. Most items add somewhere between 0.25% and 1.6% of a Crucible per item. However, some items (those with the ```high_potency``` tag) add between 0.6% and 3.1% of a Crucible per item instead.
+The amount of Power for each item is world-specific, but falls within one of two ranges. 
+
+| Tag Status  | Yield Range (Percent of Crucible) |
+| ------------- | ------------- |
+| No ```high_potency``` tag | 0.25% to 1.6%  |
+| Tagged ```high_potency``` | 0.6% to 3.1%  |
 
 ### Recipes
 Some items are the inputs to recipes. See JEI or the Journal for a list of these recipes. The only hidden information for these comes from Transmutation recipes, which each have a hidden minimum total amount of relevant Power that must be met for the recipe to work, even if you add the right item to the right combination of Powers.
