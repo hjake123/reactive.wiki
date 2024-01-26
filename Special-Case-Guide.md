@@ -35,4 +35,9 @@ Placing a lit candle near the Crucible and adding Soul Power and a Carved Pumpki
 ### Study of the Allay
 This is mostly a creative writing entry, but it does provide one hint: if you give an Allay a Quartz Bottle, it will eventually fill the bottle with Soul Power for you, completely for free.
 
+# Redstone Riddles
+Describes the way the [[Crucible]] interacts with Redstone Signalling.
+
+# 
+
 
