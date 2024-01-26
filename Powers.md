@@ -5,7 +5,7 @@ The Base Powers are **Light, Mind, Soul, Blaze, Warp,** and **Vital**. These six
 
 ![rune_circle_example](https://github.com/hjake123/reactive/assets/5803666/3811e8f1-3270-42ba-ab2b-522c178b1051)
 
-In this diagram, we see that the order of Powers (starting at the top) is Blaze, Light, Warp, Mind, Soul, Vital. To restate, this is not the only order these powers could take! Most worlds will have a different order to this. Discovering the order in your world is one of the challenges intended in the mod's design.
+In this diagram, we see that the order of Powers (starting at the top) is ```Blaze, Light, Warp, Mind, Soul, Vital```. To restate, this is not the only order these powers could take! Most worlds will have a different order to this. Discovering the order in your world is one of the challenges intended in the mod's design.
 
 Dotted lines mean that the pair of Powers will [[annihilate|Reactions]]. Think of them as opposites (like Fire and Water in a more traditional elemental model). In this model, the opposites are Blaze vs Mind, Light vs Soul, and Warp vs Vital.
 
