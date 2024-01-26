@@ -9,7 +9,7 @@ Acid Blocks behave much like Powder Snow, but have the following effects on enti
 | Living Entity | Takes constant burning damage and is slowed |
 | Item Stack | Items are removed from the stack (1 / tick) |
 | Item with Durability | Durability is degraded (3 points / tick) |
-| Dirt or Grass Derivative Block | Transformed into Coarse Dirt |
+| Dirt or Grass Derivative Block | Transforms into Coarse Dirt |
 | Leaves and Plants | Acid moves down and overwrites the block immediately |
 | Log, Plank, Wool, Carpet, or Dripstone | Acid occasionally moves down and overwrites the block |
 | Copper | Weathering process is accelerated |
