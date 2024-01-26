@@ -36,8 +36,22 @@ Placing a lit candle near the Crucible and adding Soul Power and a Carved Pumpki
 This is mostly a creative writing entry, but it does provide one hint: if you give an Allay a Quartz Bottle, it will eventually fill the bottle with Soul Power for you, completely for free.
 
 # Redstone Riddles
-Describes the way the [[Crucible]] interacts with Redstone Signalling.
+Leads the player to experiment with how the Crucible reacts to redstone signals and what it outputs to a Comparator. Check [[Crucible]] for a full summary of this mechanic.
 
-# 
+# The Eye of the World
+You must create the Occult Symbol by transmuting an Iron Symbol with Curse and place it to unlock this entry. The Occult Symbol attracts Zombies, Skeletons, Spiders, and Creepers nearby, and it passively infects nearby Crucibles with Curse. To progress, use a Scroll of Transmutation on the Occult Symbol.
+### Intrinsic Harvesting
+This section describes how to harvest Power from "yourself" using an Occult Symbol. Just click the symbol with a Quartz Bottle! Of course, it's not a safe thing to do. Each kind of Power you draw will harm you in some way. You can't control which happens, so be ready for each.
+
+| Power Received | Cost |
+|---|---|
+| Acid | 12 damage, weakness and mining fatigue. |
+| Body | Hunger. |
+| Blaze | Freezes you for a moment. |
+| Verdant | 2 damage, and poison. |
+| Light | Invisibility. |
+| Mind | Level drain. Impossible without enough xp. |
+
+
 
 
