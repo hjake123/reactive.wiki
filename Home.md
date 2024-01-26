@@ -3,5 +3,3 @@ Welcome to the reactive wiki! This will serve as an out-of-game reference for al
 [Getting Started](https://github.com/hjake123/reactive/wiki/Getting-Started)
 
 If you're a pack dev, be sure to refer to the README for a guide to the config files.
-
-This wiki is still very much work in progress. If you find areas that you were hoping would have more info, please open an issue!
