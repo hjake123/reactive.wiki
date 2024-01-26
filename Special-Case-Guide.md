@@ -15,14 +15,22 @@ Also, an End Rod performs the same, but with Light Power.
 Requires that you have been hit by the effects of emptying the Curse power to unlock.
 
 Applying Curse to a [[Volt Cell]] creates a Corrupt Cell. Placing that beneath a Crucible will cause its [[Integrity]] to fall, until it is destroyed, which unlocks "Failure Sequence".
+
 ### Failure Sequence
 Placing a Comparator facing a Crucible while its Integrity falls reveals that the Comparator turns off, allowing a piston to move the Corrupt Cell and prevent the failure in an automatic way.
+
+# Empty Space
+Requires Synthesis to discover. Teaches the player to make Motion Salts by searching for the "Falling" [[Reaction|Reactions]]. Obtaining Motion Salts unlocks:
+
+### Motion Salts
+Describes the properties of Motion Salt Blocks; namely, that they can cause normally stable blocks to fall like sand. Placing a Motion Salt Block above a Volt Cell unlocks the entry on [[Displacement]].
 
 # End Crystals
 End Crystals are a Stimulus for two reactions. Performing both of the special reactions at once creates the Secret Scale, the core material for [[Gravity Manipulation]].
 
 ### Falling With Style
 Hints at the existence of the second important reaction.
+
 ### Home Grown Levitation
 Hints at the existence of the first important reaction.
 
@@ -38,8 +46,16 @@ This is mostly a creative writing entry, but it does provide one hint: if you gi
 # Redstone Riddles
 Leads the player to experiment with how the Crucible reacts to redstone signals and what it outputs to a Comparator. Check [[Crucible]] for a full summary of this mechanic.
 
+# Sacrifice
+Killing creatures near the Crucible adds (world specific; 1.8% - 3.8%) Vital Power to it, unless they are undead killed by something other then fire, in which case Curse Power is input instead. There are four categories of creature that each have a chance to be the best thing to sacrifice; these add (world specific; 18% - 38%) instead. The categories are:
+* Animals (Passive Mobs)
+* Villagers
+* Piglins and Hoglins
+* Monsters (Spiders, Creepers, etc.)
+
 # The Eye of the World
 You must create the Occult Symbol by transmuting an Iron Symbol with Curse and place it to unlock this entry. The Occult Symbol attracts Zombies, Skeletons, Spiders, and Creepers nearby, and it passively infects nearby Crucibles with Curse. To progress, use a Scroll of Transmutation on the Occult Symbol.
+
 ### Intrinsic Harvesting
 This section describes how to harvest Power from "yourself" using an Occult Symbol. Just click the symbol with a Quartz Bottle! Of course, it's not a safe thing to do. Each kind of Power you draw will harm you in some way. You can't control which happens, so be ready for each.
 
@@ -52,6 +68,12 @@ This section describes how to harvest Power from "yourself" using an Occult Symb
 | Light | Invisibility. |
 | Mind | Level drain. Impossible without enough xp. |
 
+# The Power of the Sea
+See [[Area Memory]].
 
+# Water Droplets
+Using a Sponge and Warp Power, you can make the Effusive Sponge, which when placed a distance above the Crucible will quickly refill it with water whenever it is empty.
 
+# Water Writing
+Book and Quills behave uniquely when thrown into a Crucible with Mind Power inside. Specifically, if there is a low amount of Mind, the book is emptied of its text and more Mind power is generated. If there is a high amount, the Book has random text added to it, and Mind is consumed.
 
