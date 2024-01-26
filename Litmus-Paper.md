@@ -18,9 +18,9 @@ The bottom line is the Reaction Status. There are a few possible Statuses, each 
 | Status Message | Meaning |
 |---|---|
 | STABLE | The Power(s) in the Crucible cannot react at all. |
-| SINGLE POWER REACTION MISSING STIMULUS | A reaction involving only one Power is ready to happen at this concentration, but it's missing a stimulus. |
-| MULTI POWER REACTION MISSING STIMULUS | A reaction involving more than one Power is ready to happen at this concentration, but it's missing a stimulus. |
-| BELOW REACTION POWER THRESHOLD | At least one Power present could take part in a reaction, if there was more of it in the Crucible. |
+| SINGLE POWER REACTION MISSING STIMULUS | A reaction involving only one Power is possible, but it's missing a stimulus. |
+| MULTI POWER REACTION MISSING STIMULUS | A reaction involving more than one Power is possible, but it's missing a stimulus. |
+| BELOW REACTION POWER THRESHOLD | At least one Power present could take part in a reaction, and has all necessary requirements to do so, but there is not enough of it in the Crucible. |
 | REACTION MISSING CATALYST ITEM | A reaction could occur, if the right item were present inside the Crucible. |
 | REACTION INHIBITED | A reaction meets all requirements, but is being prevented by a surplus of Body Power. |
 | REACTING | A reaction is currently happening. |
