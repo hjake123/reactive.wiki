@@ -23,7 +23,7 @@ Some items are the inputs to recipes. See JEI or the Journal for a list of these
 Also, keep in mind that there _are_ allowed to be Powers besides those listed in the recipe. For example, if a recipe requires Blaze, and the Crucible contains both Blaze and Body, the presence of Body will not prevent the recipe from working.
 
 ### Area Memory
-Crucible occasionally scan the world around them for particular objects, which they then memorize. These objects can cause the Crucible to do things like gather Power or unlock new kinds of Reactions, and are sometimes required by Objects of Study. See [[Area Memory]] for a complete summary.
+Crucibles occasionally scan the world around them for particular objects, which they then memorize. These objects can cause the Crucible to do things like gather Power or unlock new kinds of Reactions, and are sometimes required by Objects of Study. See [[Area Memory]] for a complete summary.
 
 ### Reactions
 Depending on the mixture of Powers in a Crucible and the status of its area memory, different Reactions may occur. These range between beneficial effect, the creation of new Powers, and hazardous phenomena. See [[Reactions]] for a complete summary.
