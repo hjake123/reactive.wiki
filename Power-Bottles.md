@@ -4,6 +4,9 @@ By clicking a Crucible that has at least 38% its capacity of some Power inside i
 
 Aside from long-term storage of Powers, many Bottles has their own purpose.
 
+### Bottle of Acid
+Needed to craft a [[Volt Cell]], and can be used to make a [[Bucket of Acid]].
+
 ### Bottle of Stock
 Used to make Witch's Stew, a relatively good food item.
 
