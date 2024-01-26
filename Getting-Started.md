@@ -1,3 +1,13 @@
+## Quick Guide
+1. Craft a Journal of Alchemy
+2. Craft a Scroll of Transmutation
+3. Click on a Cauldron with the Scroll of Transmutation, making the Crucible
+4. Fill the Crucible with Water using a bucket or similar Forge fluid compatible item
+5. Drop items into the Crucible to redeem their Power (if you want guidance, check the client config for a setting that will help)
+6. Use Powers to perform Transmutation recipes, and be wary of Reactions
+7. Creating a Volt Cell to put under the Crucible
+8. Investigate Objects of Study to advance
+
 ## Powers
 Reactive introduces a new kind of ingredient, [[Powers]], which you can think of as elemental kinds of energy. There are thirteen total powers, which are categorized into:
 * Base Powers (6 total)
@@ -30,6 +40,8 @@ Each item transmuted takes a certain 'cost', split between each relevant Power i
 
 ## Reactions
 [[Reactions]] are world-specific interactions between Powers (especially Base Powers) that take place automatically when their requirements are met. When you witness a reaction, its information will be automatically unlocked in the Journal of Alchemy.
+
+In particular, the Synthesis reactions require that you place a Volt Cell below the Crucible and mix the right pair of Base Powers. Do so, and you will unlock the latter part of the mod's content.
 
 ## Objects of Study
 Alongside Reactions, certain special cases have unique handling in the mod. These special cases are the topics of the Objects of Study section of the Journal, and the main gameplay of the mod is discovering them and determining how to have them be useful. A full guide to these special cases is [[here|Special Case Guide]].
