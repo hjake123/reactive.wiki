@@ -14,8 +14,8 @@ The amount of Power for each item is world-specific, but falls within one of two
 
 | Tag Status  | Yield Range (Percent of Crucible) |
 | ------------- | ------------- |
-| No ```high_potency``` tag | 0.25% to 1.6%  |
-| Tagged ```high_potency``` | 0.6% to 3.1%  |
+| No ```high_potency``` tag | 2.5% to 15.6%  |
+| Tagged ```high_potency``` | 5.6% to 31.3%  |
 
 ### Recipes
 Some items are the inputs to recipes. See JEI or the Journal for a list of these recipes. The only hidden information for these comes from Transmutation recipes, which each have a hidden minimum total amount of relevant Power that must be met for the recipe to work, even if you add the right item to the right combination of Powers.
