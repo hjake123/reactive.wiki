@@ -20,8 +20,6 @@ Each Power is meant to represent one kind of magic or energy that is important t
 ### Obtaining Powers
 Powers can be obtained by adding ingredients to the [[Crucible]], at which point the Power is kept inside of it. Usually, which ingredient provides which Power is not obvious to the player, but there is a client-side config option that allows JEI to show all Power sources. With vanilla ingredients, the associations are usually hinted at in the Journal somewhere. Using [[Litmus Paper]] allows you to see what Powers are already in the Crucible.
 
-You can use a Quartz Bottle to collect Base and some Other Powers as items.
-
 ### Passive Gathering
 Blaze Power in particular is not able to be collected by dissolution. Instead, you need to use the [[Area Memory]] system, by which certain objects can influence a Crucible simply by being placed in the world near it. 
 
