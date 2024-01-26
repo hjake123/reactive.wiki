@@ -29,8 +29,9 @@ Hints at the existence of the first important reaction.
 # Pumpkin Magic
 This entry talks about summoning spirits, so look to "Spirit Summoning".
 
-# Spirit Summoning
+### Spirit Summoning
 Placing a lit candle near the Crucible and adding Soul Power and a Carved Pumpkin summons either an Allay or a Vex (world-specific). If you get Allays by default, adding enough Curse will bring out Vexes. If you get Vexes by default, adding enough Mind will bring out Allays. Summoning an Allay unlocks:
+
 ### Study of the Allay
 This is mostly a creative writing entry, but it does provide one hint: if you give an Allay a Quartz Bottle, it will eventually fill the bottle with Soul Power for you, completely for free.
 
