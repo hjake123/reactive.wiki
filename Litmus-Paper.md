@@ -17,7 +17,7 @@ When there are no powers, this list reads 'WATER', to signal that there's just p
 The bottom line is the Reaction Status. There are a few possible Statuses, each of which tells you about what conditions still need to be met for a [[Reaction|Reactions]] to occur.
 | Status Message | Meaning |
 |---|---|
-| STABLE | The Power(s) in the Crucible have no associated reactions at all. |
+| STABLE | The Power(s) in the Crucible cannot react at all. |
 | SINGLE POWER REACTION MISSING STIMULUS | A reaction involving only one Power is ready to happen at this concentration, but it's missing a stimulus. |
 | MULTI POWER REACTION MISSING STIMULUS | A reaction involving more than one Power is ready to happen at this concentration, but it's missing a stimulus. |
 | BELOW REACTION POWER THRESHOLD | At least one Power present could take part in a reaction, if there was more of it in the Crucible. |
