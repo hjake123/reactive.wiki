@@ -1,0 +1,20 @@
+By clicking a Crucible that has at least 38% its capacity of some Power inside it with a Quartz Bottle, you can capture a Bottle of Power. These bottles can then be shift-right-clicked back into the Crucible, which adds a world-specific amount (31% - 35%) of the same Power back.
+
+![Image of every kind of Power Bottle](https://github.com/hjake123/reactive/assets/5803666/80a847e1-4ba7-4009-b476-253cce521689)
+
+Aside from long-term storage of Powers, many Bottles has their own purpose.
+
+### Bottle of Stock
+Used to make Witch's Stew, a relatively good food item.
+
+### Bottle of Fire
+A furnace fuel that burns 20 items per bottle. Also, the bottle hurts to hold.
+
+### Bottles of Light and Soul
+Used to make Lanterns and Soul Lanterns at a lower Iron cost.
+
+### Bottle of Warp
+Used in an Object of Study to enable single-use teleportation.
+
+### Bottle of Nature
+Can be composted.
