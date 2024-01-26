@@ -1,4 +1,4 @@
-## Quick Guide
+## Quick Start
 1. Craft a Journal of Alchemy
 2. Craft a Scroll of Transmutation
 3. Click on a Cauldron with the Scroll of Transmutation, making the [[Crucible]]
