@@ -29,3 +29,19 @@ Crucibles occasionally scan the world around them for particular objects, which 
 
 ### Reactions
 Depending on the mixture of Powers in a Crucible and the status of its area memory, different Reactions may occur. These range between beneficial effect, the creation of new Powers, and hazardous phenomena. See [[Reactions]] for a complete summary.
+
+### Redstone
+The Crucible responds to Redstone, and provides comparator output. However, this is not as simple as you might believe.
+
+If a strong input signal is above (world specific; 11 - 14), it will cause one of three (world specific) outcomes:
+* The Crucible's Power content is voided, but the water remains.
+* The Crucible's Power content is severely reduced.
+* The Crucible reacts as if it had been shift-right-clicked.
+
+Comparator output follows this formula (but you might be better served by testing it in your world empirically):
+* If the [[Integrity]] is below 85%, output 0.
+* If the Crucible is linked to an Ender Crystal, output 15.
+* Set the signal to 1 if the Crucible is full of water.
+* Add a number from 0 to (world specific; 4 - 12) depending on the amount of total Power.
+* Add (world specific; 1 - 7) if the Crucible is charged.
+* Add a fluctuating amount if the Crucible as an ender rift inside it.
