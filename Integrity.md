@@ -1,4 +1,4 @@
-Integrity is the measure of how well the Crucible's internal magical structure is functioning. In the lore of the mod, the wards of the Crucible bind it into its form and ensure that all of its behaviors work as expected.
+Integrity is the measure of how well the Crucible's internal magical structure is functioning.
 
 The Corrupt Cell removes Base Powers from the Crucible, but it does so in a way counter to the original design, so if it runs out of Base Powers to remove, it will start decreasing the Integrity.
 
