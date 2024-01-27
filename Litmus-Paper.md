@@ -24,3 +24,5 @@ The bottom line is the Reaction Status. There are a few possible Statuses, each 
 | REACTION MISSING CATALYST ITEM | A reaction could occur, if the right item were present inside the Crucible. |
 | REACTION INHIBITED | A reaction meets all requirements, but is being prevented by a surplus of Body Power. |
 | REACTING | A reaction is currently happening. |
+
+If the Crucible's [[Integrity]] is below 85, the message "CRUCIBLE INTEGRITY VIOLATION" is appended above the power list.
