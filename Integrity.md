@@ -1,6 +1,6 @@
 Integrity is the measure of how well the Crucible's internal magical structure is functioning. In the lore of the mod, the wards of the Crucible bind it into its form and ensure that all of its behaviors work as expected.
 
-The Corrupt Cell violates a core tenant of those wards; it removes Power in a way that is against the original design. So, once it runs out of Base Power to consume, the Corrupt Cell will start to lower the Integrity of the Crucible.
+The Corrupt Cell removes Base Powers from the Crucible, but it does so in a way counter to the original design, so if it runs out of Base Powers to remove, it will start decreasing the Integrity.
 
 Integrity starts at 100, and decreases every few ticks (based on a configurable value) that the Corrupt Cell remains below the Crucible. Until integrity 10, if the Corrupt Cell is removed, the Crucible will recover over a few seconds.
 
