@@ -27,15 +27,7 @@ Blaze Power in particular is not able to be collected by dissolution. Instead, y
 This system is controlled using Symbols, namely the Copper Symbol for power gathering and the Gold Symbol to enable certain Reactions (read on).
 
 ## Recipes
-There are two main kinds of recipe added by Reactive, both of which appear in JEI. 
-
-Power Release ("dissolve") recipes happen whenever you the requisite input item is inside the Crucible, and always produce the same output.
-
-Transmutation ("transmute") recipes require Powers to complete. Specifically, these criteria must be met to perform a Transmutation:
-1. You must have the correct input item inside the Crucible.
-2. Each of the required Powers must be already present in the Crucible.
-3. The total amount of Power in the Crucible must surpass a hidden minimum value.
-Each item transmuted takes a certain 'cost', split between each relevant Power in the Crucible.
+There are two main kinds of recipe added by Reactive, both of which appear in JEI. For a full summary of how these work, go [[here|Crucible#Recipes]].
 
 ## Reactions
 [[Reactions]] are world-specific interactions between Powers (especially Base Powers) that take place automatically when their requirements are met. When you witness a reaction, its information will be automatically unlocked in the Journal of Alchemy.
