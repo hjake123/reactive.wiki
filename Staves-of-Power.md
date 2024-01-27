@@ -23,10 +23,16 @@ Each step will play a sound and add particles around the Inert Staff. Do not bre
 ## Usage
 Each Staff's ability is used with right click, and slowly drains durability from the staff. Staves cannot break, however; at 1 durability remaining they simply refuse to work, like Elytra, so you always have a chance to repair them. As you craft staves, descriptions of their abilities are added to the Journal.
 
-* The Arcane Staff of Power provides a simple short-ranged attack. It fires three bolts of arcane power each time it pulses, each of which may target any nearby living being aside from Armor Stands and the wielder's pets.
-* The Blazing Staff of Power shoots Blaze fireballs wherever you look. The fireballs will converge on an entity you look at, or a point along your line of sight up to 32 blocks away.
-* The Living Staff of Power produces a healing aura while you use it. This aura provides Regeneration and a substantial Health Boost to any living brings within the aura.
-* The Radiant Staff of Power creates invisible, intangible light sources. Swinging it with left click is the only way to destroy these lights without covering over them. The beam is shoots is also very dangerous to the undead.
-* The Spectral Staff of Power conjures a cloud of spirits that obliterate living things in their area of effect, including the wielder if the AoE includes them.
-* The Warping Staff of Power has the power to teleport living beings. Using it once will select a creature, and using it again teleports that creature to the spot you are aiming. It has no range limit, but unbinds instantly if you leave the dimension the creature is in.
+### Arcane Staff of Power 
+Provides a simple short-ranged attack. It fires three bolts of arcane power each time it pulses, each of which may target any nearby living being aside from Armor Stands and the wielder's pets.
+### Blazing Staff of Power 
+Shoots Blaze fireballs wherever you look. The fireballs will converge on an entity you look at, or a point along your line of sight up to 32 blocks away.
+### Living Staff of Power 
+Produces a healing aura while you use it. This aura provides Regeneration and a substantial Health Boost to any living brings within the aura.
+### Radiant Staff of Power 
+Creates invisible, intangible light sources. Swinging it with left click is the only way to destroy these lights without covering over them. The beam is shoots is also very dangerous to the undead.
+### Spectral Staff of Power 
+Conjures a cloud of spirits that obliterate living things in their area of effect, including the wielder if the AoE includes them.
+### Warping Staff of Power 
+Has the power to teleport living beings. Using it once will select a creature, and using it again teleports that creature to the spot you are aiming. It has no range limit, but unbinds instantly if you leave the dimension the creature is in.
 
