@@ -5,7 +5,7 @@ The Corrupt Cell violates a core tenant of those wards; it removes Power in a wa
 Integrity starts at 100, and decreases every few ticks (based on a configurable value) that the Corrupt Cell is left below the Crucible. 
 | Integrity Threshold | Effect |
 |---|---|
-| 85 | Comparator output falls to 0. |
+| 85 | Comparator output falls to 0. Litmus Paper reports "CRUCIBLE INTEGRITY VIOLATION".|
 | 70 | Crucible looses the ability to process items and starts slowly voiding Power. |
 | 50 | A ring of runes becomes visible around the Crucible. |
 | 20 | A humming sound is audible. |
