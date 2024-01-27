@@ -11,6 +11,8 @@ Dotted lines mean that the pair of Powers will [[annihilate|Reactions]]. Think o
 
 Solid lines mean that, if you put a [[Volt Cell]] below the [[Crucible]], that pair of Powers can be "synthesized" together into an Esoteric Power. In this situation, Light + Warp, Mind + Soul, and Blaze + Vital are these pairs. Again, which pair makes which Esoteric Power is meant to be discovered. the synthesis reactions are catalogues in your Journal once you observe them, so you don't have to worry about forgetting them.
 
+Each Base Power has a matching [[Staff of Power|Staves of Power]].
+
 ## Esoteric Powers
 There are three distinct Esoteric Powers, numbered I, II, and III. In the diagram above, they are the white circles with runes in them. 
 
