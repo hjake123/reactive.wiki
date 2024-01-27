@@ -43,4 +43,4 @@ Each item transmuted takes a certain 'cost', split between each relevant Power i
 In particular, the Synthesis reactions require that you place a Volt Cell below the Crucible and mix the right pair of Base Powers. Do so, and you will unlock the latter part of the mod's content.
 
 ## Objects of Study
-Alongside Reactions, certain special cases have unique handling in the mod. These special cases are the topics of the Objects of Study section of the Journal, and the main gameplay of the mod is discovering them and determining how to have them be useful. A full guide to these special cases is [[here|Special Case Guide]].
+Alongside Reactions, certain special cases have unique handling in the mod. These special cases are the topics of the Objects of Study section of the Journal, and the main gameplay of the mod is discovering them and determining how to have them be useful. A full guide is [[here|Object of Study Guide]].
