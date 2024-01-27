@@ -7,6 +7,4 @@ Welcome to the Reactive Alchemy wiki! This will serve as an out-of-game referenc
 [[Pack Dev Guide]] 
 ***
 
-[[Addon Dev Guide]] 
-***
 
