@@ -2,7 +2,8 @@ Integrity is the measure of how well the Crucible's internal magical structure i
 
 The Corrupt Cell violates a core tenant of those wards; it removes Power in a way that is against the original design. So, once it runs out of Base Power to consume, the Corrupt Cell will start to lower the Integrity of the Crucible.
 
-Integrity starts at 100, and decreases every few ticks (based on a configurable value) that the Corrupt Cell is left below the Crucible. 
+Integrity starts at 100, and decreases every few ticks (based on a configurable value) that the Corrupt Cell remains below the Crucible. Until integrity 10, if the Corrupt Cell is removed, the Crucible will recover over a few seconds.
+
 | Integrity Threshold | Effect |
 |---|---|
 | 85 | Comparator output falls to 0. Litmus Paper reports "CRUCIBLE INTEGRITY VIOLATION".|
