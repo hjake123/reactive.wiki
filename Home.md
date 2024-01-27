@@ -4,7 +4,7 @@ The wiki is in progress adapting information for these versions:
 | 1.19.2-7b | 1.20.1-7e |
 |---|---|
 
-## Links
+### Guides
 [[Player Guide]] 
 ***
 
