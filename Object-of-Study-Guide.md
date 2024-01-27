@@ -38,7 +38,7 @@ Hints at the existence of the first important reaction.
 # Ender Pearls
 Unlocked by being teleported when you dissolve an Ender Pearl into a Warp solution. If you proceed to use a Hopper or some other method to add the Ender Pearl without dropping it by hand, you can unlock:
 ### Teleportation's Promise
-Doing the above suspends an 'ender rift' inside the Crucible, which tries to teleport nearby Living Entities to the Crucible's location. However, if you are holding a Ferrous Crystal, you cannot be teleported by these means, so you can safely collect the Rift into a Quartz Bottle, making a [[Linked Warp Bottle]].
+Doing the above suspends an 'ender rift' inside the Crucible, which tries to teleport nearby Living Entities to the Crucible's location. However, if you are holding a Ferrous Crystal, you cannot be teleported by these means, so you can safely collect the Rift into a Quartz Bottle, making a [[Linked Bottle of Warp]].
 
 # Nether Portals
 Unlocked by entering the Nether. The narrator in this entry is wrong about what Nether Portals do; see [[Area Memory]] for details.
