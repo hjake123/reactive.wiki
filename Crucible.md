@@ -53,7 +53,6 @@ A [[Corrupt Cell|Volt Cell#Corrupt Cell]] below the Crucible is currently the on
 
 Integrity starts at 100, and decreases every few ticks (based on a configurable value) that a Corrupt Cell remains below the Crucible. Until integrity 10, if the Corrupt Cell is removed, the Crucible will gradually recover.
 
-### Failure Sequence
 | Integrity Threshold | Effect |
 |---|---|
 | 85 | Integrity violation; comparator output falls to 0.|
