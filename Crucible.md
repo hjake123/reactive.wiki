@@ -1,4 +1,4 @@
-The Crucible is the primary crafting station and interaction point of the mod. It is essential to work with [[Powers]], is the host to all [[Reactions]], and performs many special case behaviors.
+The Crucible is the primary crafting station and interaction point of the mod.
 
 ![crucible image](https://github.com/hjake123/reactive/assets/5803666/45737376-3203-4e22-bcec-cde2bee7f459) 
 
