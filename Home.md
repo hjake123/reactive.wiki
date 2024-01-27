@@ -6,8 +6,6 @@ The wiki is in progress adapting information for these versions:
 
 ### Guides
 [[Player Guide]] 
-***
 
 [[Pack Dev Guide]] 
-***
 
