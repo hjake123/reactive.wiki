@@ -15,7 +15,7 @@ Switching the Mounted Blaze Rod for an End Rod does the same, except for Light P
 # Dead Battery
 Requires that you have been hit by the effects of emptying the Curse power to unlock.
 
-Applying Curse to a [[Volt Cell]] creates a Corrupt Cell. Placing that beneath a Crucible will cause its [[Integrity]] to fall, until it is destroyed, which unlocks "Failure Sequence".
+Applying Curse to a [[Volt Cell]] creates a Corrupt Cell. Placing that beneath a Crucible will cause its [[Integrity|Crucible#Integrity]] to fall, until it is destroyed, which unlocks "Failure Sequence".
 
 ### Failure Sequence
 Placing a Comparator facing a Crucible while its Integrity falls reveals that the Comparator turns off, allowing a piston to move the Corrupt Cell and prevent the failure in an automatic way.
