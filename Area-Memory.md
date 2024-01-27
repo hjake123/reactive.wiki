@@ -4,27 +4,27 @@ For performance reasons, the Area Memory only updates itself sporadically, so so
 
 Following is a list of every kind of block the Crucible searches for, and what they change about its functionality.
 
-* Copper Symbol
+### Copper Symbol
    * Permits the Crucible to gather Power from other nearby blocks.
-* Iron Symbol
+### Iron Symbol
    * Prevents the Crucible from gathering Power, even if there is a Copper Symbol.
    * Prevents the Crucible from collecting Power from nearby death, including Curse from dying undead.
    * Prevents summoning with the Crucible.
    * Prevents Explosion reactions from destroying their associated Gold Symbol.
-* Gold Symbol
+### Gold Symbol
    * Acts as a Stimulus for various reactions.
-* Inert Staff of Power
+### Inert Staff of Power
    * Responds to released Power if the Crucible is emptied while it is nearby.
-* Mounted Blaze Rod
+### Mounted Blaze Rod
    * Allows gathering of Blaze power.
    * Causes summoned spirits to instead be Blazes.
-* Nether Portal
+### Nether Portal
    * If a Copper Symbol is nearby, causes Power to be slowly removed from the Crucible.
       * At 81.5% Mind and over, also crystalizes into Crystalized Nether Portal.
-* Conduit
+### Conduit
    * Allows gathering (world specific: Soul or Warp) power passively.
-* End Rod
+### End Rod
    * Allows gathering Light power passively.
-* Occult Symbol and Wither Skeleton Skull
+### Occult Symbol and Wither Skeleton Skull
    * Allows gathering Curse power passively.
 
