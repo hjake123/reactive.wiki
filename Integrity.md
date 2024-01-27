@@ -11,5 +11,5 @@ Integrity starts at 100, and decreases every few ticks (based on a configurable 
 | 70 | Crucible looses the ability to process items and starts slowly voiding Power. |
 | 50 | A ring of runes becomes visible around the Crucible. |
 | 20 | A humming sound is audible. |
-| 10 | Crucible can no longer recover. Final failure sequence begins. |
+| 10 | Crucible can no longer recover. Final cascade begins. |
 | 0 | Crucible reverts to a Cauldron. |
