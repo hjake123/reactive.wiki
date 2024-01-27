@@ -45,3 +45,20 @@ Comparator output follows this formula (but you might be better served by testin
 * Add a number from 0 to (world specific; 4 - 12) depending on the amount of total Power.
 * Add (world specific; 1 - 7) if the Crucible is charged.
 * Add a fluctuating amount if the Crucible has an ender rift inside it.
+
+## Integrity
+Integrity is the measure of how well the Crucible's internal magical structure is functioning.
+
+A [[Corrupt Cell]] below the Crucible is currently the only way its integrity can decrease.
+
+Integrity starts at 100, and decreases every few ticks (based on a configurable value) that the [[Corrupt Cell]] remains below the Crucible. Until integrity 10, if the [[Corrupt Cell]] is removed, the Crucible will recover over a few seconds.
+
+### Failure Sequence
+| Integrity Threshold | Effect |
+|---|---|
+| 85 | Integrity violation; comparator output falls to 0.|
+| 70 | Crucible looses the ability to process items and starts slowly voiding Power. |
+| 50 | A ring of runes becomes visible around the Crucible. |
+| 20 | A humming sound is audible. |
+| 10 | Crucible can no longer recover. Final cascade begins. |
+| 0 | Crucible reverts to a Cauldron. |
