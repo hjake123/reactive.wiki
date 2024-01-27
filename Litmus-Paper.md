@@ -1,6 +1,6 @@
 Litmus Paper is used to measure the status of the Crucible. To use it, click on a Crucible, then click on anything else including the air to get the report to enter your chat.
 
-### Report Structure
+### Measurement Structure
 
 A typical litmus paper measurement looks something like this:
 ```
