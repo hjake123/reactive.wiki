@@ -1,0 +1,26 @@
+The Staves of Power are powerful magical tools and weapons, and can be seen as one of the major goals of interacting with the mod.
+
+![staves_of_power](https://github.com/hjake123/reactive/assets/5803666/2f7072fc-d6f3-4b55-b253-4aaf6698c754)
+
+## Obtaining
+To get a Staff of Power, you must first craft the Inert Staff of Power. This requires a Crystallized Nether Portal, which you can get by following the Nether Portal behavior described in [[Area Memory]]. Then, you must place the Inert Staff of Power within a few blocks of a Crucible. The Inert Staff will be 'exposed' to any Power you empty from the Crucible with shift-right-click.
+
+In particular, you need to expose the Inert Staff to the three Esoteric Powers in a specific order. The order is listed in the Journal as "**BLASTING, FOAMING, FALLING**; this refers to the three reactions those Esoteric Powers can have when a Gold Symbol is near. To solve the puzzle, you must test each Esoteric Power and discover if it causes the Blasting, Foaming, or Falling (Motion Salt) reaction. Then, expose the Inert Staff to the Esoteric Powers in that order.
+
+<details>
+<summary>Full Example</summary>
+Imagine that in your world, these reactions exist:
+
+Esoteric I + Gold Symbol -> Gold Foam
+Esoteric II + Gold Symbol -> Motion Salt / Block Fall
+Esoteric III + Gold Symbol -> Explosion / Blasting
+
+In that world, to craft a Staff of Power, you must expose an Inert Staff to III, then I, then II.
+</details>
+
+Each step will play a sound and add particles around the Inert Staff. Do not break it at any step of this process or you will have to restart. If you get the order wrong, you will also have to restart. Finally, expose the staff to one of the Base Powers to finalize the Staff.
+
+## Usage
+Each Staff's ability is used with right click, and slowly drains durability from the staff. Staves cannot break, however; at 1 durability remaining they simply refuse to work, like Elytra, so you always have a chance to repair them. As you craft staves, descriptions of their abilities are added to the Journal.
+
+
