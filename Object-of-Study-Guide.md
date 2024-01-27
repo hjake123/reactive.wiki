@@ -7,7 +7,7 @@ Using a Bottle on a Crucible with Power inside will void the contents and give y
 If, however, you use a Quartz Bottle, the result will be a [[Bottle of Power|Power Bottles]]
 
 # Blaze Power
-This OoS is designed to teach the [[Area Memory]] mechanic. If a Copper Symbol is near the Crucible, it will attempt to gather Power; the Mounted Blaze Rod will provide it with Blaze Power. You might have to wait for things to be detected before it works, but this method will accumulate Blaze into the Crucible.
+Designed to teach the [[Area Memory]] mechanic. If a Copper Symbol is near the Crucible, it will attempt to gather Power; the Mounted Blaze Rod will provide it with Blaze Power. You might have to wait for things to be detected before it works, but this method will accumulate Blaze into the Crucible.
 
 Also, an End Rod performs the same, but with Light Power.
 
