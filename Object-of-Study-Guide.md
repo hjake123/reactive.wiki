@@ -1,4 +1,5 @@
-This is a guide through the mechanics involved in every Object of Study in the mod. If you want to explore those unaided, this is your final warning.
+**This is a guide through the mechanics involved in every Object of Study in the mod. If you want to explore those unaided, this is your final warning.**
+
 Right, then. Each header will be the entry that starts one research chain, with subheaders for associated entries.
 
 # Magic in a Bottle
