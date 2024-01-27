@@ -20,7 +20,15 @@ The amount of Power for each item is world-specific, but falls within one of two
 | Tagged ```high_potency``` | 5.6% to 31.3%  |
 
 ### Recipes
-Some items are the inputs to recipes. See JEI or the Journal for a list of these recipes. The only hidden information for these comes from Transmutation recipes, which each have a hidden minimum total amount of relevant Power that must be met for the recipe to work, even if you add the right item to the right combination of Powers.
+Some items are the inputs to recipes.
+
+Power Release ("dissolve") recipes happen whenever the requisite input item is inside the Crucible, and always produce the same output. Contrary to their name, the item does not have to be power source for this to happen; in the base mod there is a recipe that turns dirt to mud, for example, without dirt actually providing any kind of power.
+
+Transmutation ("transmute") recipes require Powers to complete. Specifically, these criteria must be met to perform a Transmutation:
+1. You must have the correct input item inside the Crucible.
+2. Each of the required Powers must be already present in the Crucible.
+3. The total amount of Power in the Crucible must surpass a hidden minimum value.
+Each item transmuted takes a certain 'cost', split between each relevant Power in the Crucible.
 
 Also, keep in mind that there _are_ allowed to be Powers besides those listed in the recipe. For example, if a recipe requires Blaze, and the Crucible contains both Blaze and Body, the presence of Body will not prevent the recipe from working.
 
