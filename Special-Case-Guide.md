@@ -37,7 +37,13 @@ Hints at the existence of the first important reaction.
 # Ender Pearls
 Unlocked by being teleported when you dissolve an Ender Pearl into a Warp solution. If you proceed to use a Hopper or some other method to add the Ender Pearl without dropping it by hand, you can unlock:
 ### Teleportation's Promise
-Doing the above suspends an 'ender rift' inside the Crucible, which tries to teleport nearby Living Entities to the Crucible's location. However, if you are holding a Ferrous Crystal, you cannot be teleported by these means, so you can safely collect the Rift into a Quartz Bottle, making a linked [[Warp Bottle|Power Bottles#bottle-of-warp]]
+Doing the above suspends an 'ender rift' inside the Crucible, which tries to teleport nearby Living Entities to the Crucible's location. However, if you are holding a Ferrous Crystal, you cannot be teleported by these means, so you can safely collect the Rift into a Quartz Bottle, making a linked [[Warp Bottle|Power Bottles#bottle-of-warp]]; a single-use teleport back to the Crucible's current location.
+
+# Nether Portals
+Unlocked by entering the Nether. The narrator in this entry is wrong about what Nether Portals do; see [[Area Memory]] for details.
+
+# Physical Hallucinations
+Provides a method to summon Phantoms: at night, let Mind be consumed by Curse and kill something near the Crucible. Also provides a use for Phantom Membrane: creation of Phantom Residue. On its own, this residue is useless, but if can be used with Verdant Power to summon Slimes, or with an Esoteric Power to catalyze the Slow Fall reaction.
 
 # Pumpkin Magic
 This entry talks about summoning spirits, so look to "Spirit Summoning".
@@ -57,6 +63,11 @@ Killing creatures near the Crucible adds (world specific; 1.8% - 3.8%) Vital Pow
 * Villagers
 * Piglins and Hoglins
 * Monsters (Spiders, Creepers, etc.)
+
+# Something That Spreads
+Unlocked by sneaking near a Sculk Sensor. Gives some fluff about Sculk, and reveals that a Sculk Catalyst will have special behavior when placed inside a Crucible. This behavior is as follows:
+* If they are exposed to Vital, it is converted to Soul (which is somewhat lossly)
+* If they are exposed to more then 50% Soul, they begin spreading Sculk around the Crucible.
 
 # The Eye of the World
 You must create the Occult Symbol by transmuting an Iron Symbol with Curse and place it to unlock this entry. The Occult Symbol attracts Zombies, Skeletons, Spiders, and Creepers nearby, and it passively infects nearby Crucibles with Curse. To progress, use a Scroll of Transmutation on the Occult Symbol.
