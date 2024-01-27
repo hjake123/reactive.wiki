@@ -4,6 +4,7 @@ The Corrupt Cell removes Base Powers from the Crucible, but it does so in a way 
 
 Integrity starts at 100, and decreases every few ticks (based on a configurable value) that the Corrupt Cell remains below the Crucible. Until integrity 10, if the Corrupt Cell is removed, the Crucible will recover over a few seconds.
 
+### Failure Sequence
 | Integrity Threshold | Effect |
 |---|---|
 | 85 | Integrity violation; comparator output falls to 0.|
