@@ -27,7 +27,7 @@ Blaze Power in particular is not able to be collected by dissolution. Instead, y
 This system is controlled using Symbols, namely the Copper Symbol for power gathering and the Gold Symbol to enable certain Reactions (read on).
 
 ## Recipes
-There are two main kinds of recipe added by Reactive, both of which appear in JEI. For a full summary of how these work, go [[here|Crucible#Recipes]].
+There are two main kinds of recipe added by Reactive, both of which are documented in JEI and the Journal.
 
 ## Reactions
 [[Reactions]] are world-specific interactions between Powers (especially Base Powers) that take place automatically when their requirements are met. When you witness a reaction, its information will be automatically unlocked in the Journal of Alchemy.
