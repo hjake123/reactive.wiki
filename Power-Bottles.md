@@ -16,8 +16,5 @@ A furnace fuel that burns 20 items per bottle. Also, the bottle hurts to hold.
 ### Bottles of Light and Soul
 Used to make Lanterns and Soul Lanterns at a lower Iron cost.
 
-### Bottle of Warp
-Useless normally, but using a secret method you can attune it to the location of a Crucible. Then, clicking with the bottle will expend the Warp inside to teleport you to the Crucible. This teleportation fails if you are holding a Ferrous Crystal.
-
 ### Bottle of Nature
 Can be composted.
