@@ -1,0 +1,1 @@
+A Linked Bottle of Warp functions as a single-use teleportation item. 
