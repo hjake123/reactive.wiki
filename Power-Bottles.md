@@ -2,7 +2,7 @@ By clicking a Crucible that has at least 38% its capacity of some Power inside i
 
 ![Image of every kind of Power Bottle](https://github.com/hjake123/reactive/assets/5803666/80a847e1-4ba7-4009-b476-253cce521689)
 
-Aside from long-term storage of Powers, many Bottles has their own purpose.
+Aside from long-term storage of Powers and repairing the [[Staves of Power]], many Bottles has their own purpose.
 
 ### Bottle of Acid
 Needed to craft a [[Volt Cell]], and can be used to make an [[Acid Bucket]].
