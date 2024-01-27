@@ -9,7 +9,7 @@ If, however, you use a Quartz Bottle, the result will be a [[Bottle of Power|Pow
 # Blaze Power
 Designed to teach the [[Area Memory]] mechanic. If a Copper Symbol is near the Crucible, it will attempt to gather Power; the Mounted Blaze Rod will provide it with Blaze Power. You might have to wait for things to be detected before it works, but this method will accumulate Blaze into the Crucible.
 
-Also, an End Rod performs the same, but with Light Power.
+Switching the Mounted Blaze Rod for an End Rod does the same, except for Light Power.
 
 # Dead Battery
 Requires that you have been hit by the effects of emptying the Curse power to unlock.
