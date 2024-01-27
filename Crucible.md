@@ -51,7 +51,7 @@ Integrity is the measure of how well the Crucible's internal magical structure i
 
 A [[Corrupt Cell|Volt Cell#Corrupt Cell]] below the Crucible is currently the only way its integrity can decrease.
 
-Integrity starts at 100, and decreases every few ticks (based on a configurable value) that the Corrupt Cell remains below the Crucible. Until integrity 10, if the Corrupt Cell is removed, the Crucible will recover over a few seconds.
+Integrity starts at 100, and decreases every few ticks (based on a configurable value) that a Corrupt Cell remains below the Crucible. Until integrity 10, if the Corrupt Cell is removed, the Crucible will gradually recover.
 
 ### Failure Sequence
 | Integrity Threshold | Effect |
