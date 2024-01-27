@@ -11,5 +11,3 @@ The wiki is in progress adapting information for these versions:
 [[Pack Dev Guide]] 
 ***
 
-[[Modder's Guide]]
-
