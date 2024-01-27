@@ -10,5 +10,4 @@ Integrity starts at 100, and decreases every few ticks (based on a configurable 
 | 50 | A ring of runes becomes visible around the Crucible. |
 | 20 | A humming sound is audible. |
 | 10 | Crucible can no longer recover. Ring disappears, hum stops with a sound effect. |
-| 2 | Final failure sequence starts. |
 | 0 | Crucible reverts to a Cauldron. |
