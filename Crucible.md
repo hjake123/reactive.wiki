@@ -30,6 +30,9 @@ Crucibles occasionally scan the world around them for particular objects, which 
 ### Reactions
 Depending on the mixture of Powers in a Crucible and the status of its area memory, different Reactions may occur. These range between beneficial effect, the creation of new Powers, and hazardous phenomena. See [[Reactions]] for a complete summary.
 
+### End Crystals
+Certain Reactions may call the Crucible to seek nearby End Crystals. If one is identified, the End Crystal's energy beam will be targeted at the Crucible until the Crucible determines that the connection is no longer needed, at which time the beam should be disabled. Breaking the Crucible should also disable the beam.
+
 ### Redstone
 The Crucible responds to Redstone, and provides comparator output. However, this is not as simple as you might believe.
 
@@ -39,7 +42,7 @@ If a strong input signal is above (world specific; 11 - 14), it will cause one o
 * The Crucible reacts as if it had been shift-right-clicked.
 
 Comparator output follows this formula (but you might be better served by testing it in your world empirically):
-* If the Crucible is linked to an Ender Crystal, output 15.
+* If the Crucible is linked to an End Crystal, output 15.
 * Set the signal to 1 if the Crucible is full of water.
 * Add a number from 0 to (world specific; 4 - 12) depending on the amount of total Power.
 * Add (world specific; 1 - 7) if the Crucible is charged.
