@@ -6,7 +6,7 @@
 5. Drop items into the Crucible to redeem their [[Power|Powers]]
 6. Use Powers to perform Transmutation recipes, and be wary of [[Reactions]]
 7. Create a [[Volt Cell]] to put under the Crucible
-8. Investigate [[Objects of Study|Special Case Guide]] to advance
+8. Investigate [[Objects of Study|Object of Study Guide]] to advance
 
 ## Powers
 Reactive introduces a new kind of ingredient, [[Powers]], which you can think of as elemental kinds of energy. There are thirteen total powers, which are categorized into:
