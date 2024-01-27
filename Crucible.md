@@ -39,7 +39,6 @@ If a strong input signal is above (world specific; 11 - 14), it will cause one o
 * The Crucible reacts as if it had been shift-right-clicked.
 
 Comparator output follows this formula (but you might be better served by testing it in your world empirically):
-* If the Integrity is below 85%, output 0.
 * If the Crucible is linked to an Ender Crystal, output 15.
 * Set the signal to 1 if the Crucible is full of water.
 * Add a number from 0 to (world specific; 4 - 12) depending on the amount of total Power.
