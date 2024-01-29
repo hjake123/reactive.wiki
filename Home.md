@@ -6,6 +6,6 @@ The wiki is up-to-date for these versions:
 
 To get started, you can view the [[Player Guide]], or just jump between articles using the sidebar.
 
-If you have a question, check the [[FAQ]] first!
+If you have a specific question, check the [[FAQ]] first.
 
 
