@@ -1,7 +1,6 @@
 The Occult Symbol is a Curse-infected version of the Iron Symbol, and has a few useful properties.
 
 ![occult_symbol](https://github.com/hjake123/reactive/assets/5803666/468ac147-655d-4d7b-bfcc-48c9acbb79ea)
-
 ## Obtaining
 To create an Occult Symbol, follow the transmutation recipe with Iron Symbol + Curse. 
 
