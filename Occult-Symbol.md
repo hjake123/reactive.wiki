@@ -7,7 +7,7 @@ To create an Occult Symbol, follow the transmutation recipe with Iron Symbol + C
 ## Usage
 The Occult Symbol, while placed, is of interest to nearby Zombies, Skeletons, Creepers, and Spiders, who will path-find to it (though not in preference to attacking the player). It also acts as a passive source of Curse if near a Crucible that is [[gathering Power|Area Memory]].
 
-Using a Scroll of Transmutation on it causes black particles to appear around it, and signals that the Symbol has a new use now.
+Using a Scroll of Transmutation on it causes black particles to appear around it, and unlocks the ability to Harvest using it.
 
 ### Harvesting
 Using a Quartz Bottle on the Symbol creates a random [[Power Bottle|Power Bottles]] of some kind. The Power is 'extracted' from your player character, so you will suffer an ill effect when you do this. There is no way to choose what Power is taken (and therefore which consequence must be endured).
