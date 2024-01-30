@@ -8,7 +8,7 @@ To create a Crucible, craft a Cauldron and place it in the world. Then, craft a 
 ## Usage
 Before the Crucible is useful, it must be filled with water. This can be done using any Forge fluid compatible item container, such as the vanilla Water Bucket. There's no need to heat it once filled.
 
-If you wish to empty the Crucible, shift-right-click with an empty hand. This will void any Power inside. Some kind of Power cause effects in the surrounding area when emptied, which can be dangerous, so be careful!
+If you wish to empty the Crucible, shift-right-click with an empty hand. This will void any Power inside. Some kinds of Power cause effects in the surrounding area when emptied, which can be dangerous, so be careful!
 
 Item entities inside the Crucible are periodically checked and processed. If you don't want to throw items in manually, any kind of automatic insertion (e.g. Hoppers) will drop items as entities inside the Crucible for you. If the item matches any of the ```'power'_sources``` tags, it will be dissolved and a small amount of the corresponding power will be added to the Crucible. Associations between items and these tags are not shown in game unless you enable the ```showPowerSources``` client config option.
 
