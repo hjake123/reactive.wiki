@@ -21,7 +21,7 @@ Each Esoteric Power is randomly assigned to perform one of three special [[react
 ## Other Powers and Curse
 There are four kinds of Power not yet accounted for by the above.
 ### Acid
-Acid is made mainly using spider eyes, gunpowder, and Crimson flora, and it is an important ingredient in the [[Volt Cell]]. It is also used in making Pure Quartz from Nether Quartz and can be put into a bucket and placed in the world as a deadly gel-like block.
+Acid is made mainly using spider eyes, gunpowder, and Crimson flora, and it is an important ingredient in the [[Volt Cell]]. It is also used in making Pure Quartz from Nether Quartz and can be put into [[a bucket|Acid Bucket]] and placed in the world as a deadly gel-like block.
 ### Body
 'Body' is meant to be something like chicken stock. It's used to make stew, and also prevent Reactions. Specifically, having more then a world-specific amount of Body (somewhere between 1.25% and 12.5%) will fully inhibit all reactions that do not include Body as a reagent.
 ### Verdant
