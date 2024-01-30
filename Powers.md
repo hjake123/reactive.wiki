@@ -16,7 +16,7 @@ Each Base Power has a matching [[Staff of Power|Staves of Power]].
 ## Esoteric Powers
 There are three distinct Esoteric Powers, numbered I, II, and III. In the diagram above, they are the white circles with runes in them. 
 
-Each Esoteric Power is randomly assigned to perform one of three special [[reactions|Reactions]] when a Gold Symbol is near the Crucible. (see [[Area Memory]]). Also, all three Esoteric Powers are needed to create the [[Staves of Power|Staff of Power]].
+Each Esoteric Power is randomly assigned to perform one of three special [[reactions|Reactions]] when a Gold Symbol is near the Crucible. (see [[Area Memory]]). Also, all three Esoteric Powers are needed to create the [[Staves of Power]].
 
 ## Other Powers and Curse
 There are four kinds of Power not yet accounted for by the above.
