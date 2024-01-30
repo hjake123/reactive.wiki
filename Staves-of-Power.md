@@ -20,7 +20,7 @@ Esoteric III + Gold Symbol -> Explosion / Blasting
 In that world, to craft a Staff of Power, you must expose an Inert Staff to III, then I, then II.
 </details>
 
-Each step will play a sound and add particles around the Inert Staff. Do not break it at any step of this process or you will have to restart. If you get the order wrong, you will also have to restart. Finally, expose the staff to one of the Base Powers to finalize the Staff.
+Each successful step will play a sound and add particles around the Inert Staff. Do not break it at any step of this process or you will have to restart. If you get the order wrong, you will also have to restart. Finally, expose the staff to one of the Base Powers to finalize the Staff.
 
 ## Usage
 Each Staff's ability is used with right click, and slowly drains durability from the staff. Staves cannot break, however; at 1 durability remaining they simply refuse to work, like Elytra, so you always have a chance to repair them. As you craft staves, descriptions of their abilities are added to the Journal.
