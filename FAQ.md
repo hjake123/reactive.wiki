@@ -24,7 +24,9 @@ Q: _I'm crashing, or a recipe/reaction seems fully impossible in my world!_
 A: Oh no! Please submit an issue here, I'll check and let you know as soon as I've resolved the matter.
 ***
 Q: _I'm in 1.18.2, and my mod looks different to what's in this wiki!_
+
 A: That's correct. 1.18.2 is currently many months behind on development since I don't play that version anymore. I'll still fix crashing issues, but otherwise that version is not being supported. If you ask nicely or repeatedly enough, maybe I would attempt a backport. 
 ***
 Q: _I want to talk to you specifically about something!_
-A: Sure! My Discord is 'hyperlynx', so send my a message there and I'll help you with anything about the mod.
+
+A: Sure! My Discord is 'hyperlynx', so send me a message there and I'll help you with anything about the mod when I have time.
