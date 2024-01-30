@@ -12,7 +12,9 @@ In particular, you need to expose the Inert Staff to the three Esoteric Powers i
 Imagine that in your world, these reactions exist:
 
 Esoteric I + Gold Symbol -> Gold Foam
+
 Esoteric II + Gold Symbol -> Motion Salt / Block Fall
+
 Esoteric III + Gold Symbol -> Explosion / Blasting
 
 In that world, to craft a Staff of Power, you must expose an Inert Staff to III, then I, then II.
