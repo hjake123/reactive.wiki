@@ -1,4 +1,4 @@
-A Reaction is a phenomena that can occur when one or more specific Powers exists inside the Crucible, and certain other conditions are also met. When a player is near a reaction, the associated Journal entry (under 'Reactions') is unlocked; if they observed it without any extraneous Powers present, its formula will also be unlocked. Discovering these reactions is another of the major wings of the mod's intended experience.
+A Reaction is a phenomenon that can occur when one or more specific Powers exists inside the Crucible, and certain other conditions are also met. When a player is near a reaction, the associated Journal entry (under 'Reactions') is unlocked; if they observed it without any extraneous Powers present, its formula will also be unlocked. Discovering these reactions is another of the major wings of the mod's intended experience.
 
 ## Reaction Stimuli
 A stimulus is a kind of external influence that a Reaction won't happen without. Each Reaction has exactly one.
