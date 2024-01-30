@@ -5,7 +5,7 @@ The Staves of Power are powerful magical tools and weapons, and can be seen as o
 ## Obtaining
 First, craft the Inert Staff of Power. This requires a Crystallized Nether Portal, which you can get by following the Nether Portal behavior described in [[Area Memory]]. Then, you must place the Inert Staff of Power within a few blocks of a Crucible. The Inert Staff will be 'exposed' to any Power you empty from the Crucible with shift-right-click.
 
-In particular, you need to expose the Inert Staff to the three Esoteric Powers in a specific order. The order is listed in the Journal as "**BLASTING, FOAMING, FALLING**; this refers to the three reactions those Esoteric Powers can have when a Gold Symbol is near. To solve the puzzle, you must test each Esoteric Power and discover if it causes the Blasting, Foaming, or Falling (Motion Salt) reaction. Then, expose the Inert Staff to the Esoteric Powers in that order.
+In particular, you need to expose the Inert Staff to the three Esoteric Powers in a specific order. The order is listed in the Journal as "**BLASTING, FOAMING, FALLING**"; this refers to the three reactions those Esoteric Powers can have when a Gold Symbol is near. To solve the puzzle, you must test each Esoteric Power and discover if it causes the Blasting, Foaming, or Falling (Motion Salt) reaction. Then, expose the Inert Staff to the Esoteric Powers in that order.
 
 <details>
 <summary>Full Example</summary>
