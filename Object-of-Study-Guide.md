@@ -71,19 +71,10 @@ Unlocked by sneaking near a Sculk Sensor. Gives some fluff about Sculk, and reve
 * If they are exposed to more then 50% Soul, they begin spreading Sculk around the Crucible.
 
 # The Eye of the World
-You must create the Occult Symbol by transmuting an Iron Symbol with Curse and place it to unlock this entry. The Occult Symbol attracts Zombies, Skeletons, Spiders, and Creepers nearby, and it passively infects nearby Crucibles with Curse. To progress, use a Scroll of Transmutation on the Occult Symbol.
+You must create the [[Occult Symbol]] by transmuting an Iron Symbol with Curse and place it to unlock this entry. To progress, use a Scroll of Transmutation on the Occult Symbol.
 
 ### Intrinsic Harvesting
-This section describes how to harvest Power from "yourself" using an Occult Symbol. Just click the symbol with a Quartz Bottle! Of course, it's not a safe thing to do. Each kind of Power you draw will harm you in some way. You can't control which happens, so be ready for each.
-
-| Power Received | Cost |
-|---|---|
-| Acid | 12 damage, weakness and mining fatigue. |
-| Body | Hunger. |
-| Blaze | Freezes you for a moment. |
-| Verdant | 2 damage, and poison. |
-| Light | Invisibility. |
-| Mind | Level drain. Impossible without enough xp. |
+This section describes how to harvest Power from "yourself" using an [[Occult Symbol]].
 
 # The Power of the Sea
 See [[Area Memory]].
