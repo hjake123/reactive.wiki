@@ -21,7 +21,7 @@ Occurs when opposing [[Base Powers|Powers#Base Powers]] are present together. Th
 * Salt - Apprentice's Salts are formed. If the power balance is high enough, the Crucible crusts over completely, voiding all Power.
 
 ### Synthesis
-Occurs when certain adjacent [[Base Powers|Powers#Base Powers]] are present. All Synthesis reactions require the Electric Charge stimuli, and each of the three produces a different Esoteric Power. 
+Occurs when certain adjacent [[Base Powers|Powers#Base Powers]] are present. Each of these require the Electric Charge stimuli, and each of the three produces a different Esoteric Power. 
 
 In some worlds there also exists a synthesis reaction with no stimulus that forms Verdant out of Vital and Body or, alternatively, Vital out of Verdant and Light.
 
