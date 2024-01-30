@@ -17,7 +17,7 @@ A: Prismarine and Sculk are prime sources.
 ***
 Q: _I'm playing UniversIO, how do I do anything?_
 
-A: UniversIO added many of the elements from Alchemistry as Power Sources, and then didn't document which were which. Nitrogen will give you Mind; from there, you can make Litmus Paper to figure out the rest, or chest their discord for information.
+A: UniversIO added many of the elements from Alchemistry as Power Sources, and then didn't document which were which. Nitrogen will give you Mind; from there, you can make Litmus Paper to figure out the rest, or check their discord for information.
 ***
 Q: _I'm crashing, or a recipe/reaction seems fully impossible in my world!_
 
