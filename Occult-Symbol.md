@@ -10,7 +10,7 @@ The Occult Symbol, while placed, is of interest to nearby Zombies, Skeletons, Cr
 Using a Scroll of Transmutation on it causes black particles to appear around it, and signals that the Symbol has a new use now.
 
 ### Harvesting
-Using a Quartz Bottle on the Symbol creates a random [[Power Bottle|Power Bottles]] of some kind. The Power is 'extracted' from your player character, so you will suffer an ill effect when you do this. There is no way to choose with Power is taken (and therefore which consequence must be endured).
+Using a Quartz Bottle on the Symbol creates a random [[Power Bottle|Power Bottles]] of some kind. The Power is 'extracted' from your player character, so you will suffer an ill effect when you do this. There is no way to choose what Power is taken (and therefore which consequence must be endured).
 | Power Received | Consequence |
 |---|---|
 | Acid | 6 hearts of damage, weakness and mining fatigue. |
