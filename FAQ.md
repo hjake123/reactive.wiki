@@ -19,7 +19,7 @@ Q: _I'm playing UniversIO, how do I do anything?_
 
 A: UniversIO added many of the elements from Alchemistry as Power Sources, and then didn't document which were which. Nitrogen will give you Mind; from there, you can make Litmus Paper to figure out the rest, or check their discord for information.
 ***
-Q: _How can I ensure my worlds all follow the same alchemy mechanics? I don't like world specific mechanics._
+Q: _How can I ensure my worlds all follow the same alchemy rules? I don't like world specific mechanics._
 
 A: Check the server configs! If you set a seed there and disable acquiring the world seed, you can have every world have the same exact rules. If for example you want your creative testing world to work exactly the same as your survival world, this would be how. You can even set a ```defaultconfig``` to ensure all worlds you make work the same way, if that's what you want.
 ***
