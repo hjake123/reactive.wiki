@@ -1,6 +1,6 @@
 Q: _How do I get Apprentice's Salts?_
 
-A: Check [[this entry|Reactions#annihilation]]. You're looking to cause the Salt reaction.
+A: Check [[this entry|Reactions#annihilation]]. You're looking to cause the Salt reaction. Once you do it one time, the formula will be in the Reactions section of the Journal of Alchemy. If you're really stuck, use commands to grant the achievements ```reactive:reactions/salt``` and ```reactive:reactions/salt_perfect``` and the entry will be unlocked for you.
 ***
 
 Q: _How do I get Blaze into the Crucible?_
