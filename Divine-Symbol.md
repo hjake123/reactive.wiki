@@ -16,7 +16,7 @@ Using some [[Power Bottle|Power Bottles]] on the Divine Symbol will 'donate' the
 | Power Donated | Reward |
 |---|---|
 | Vital | Full heal. If already full health, does not take the bottle. |
-| Light | Removes invisibility or, if not invisible, grants Glowing |
+| Light | Removes invisibility or, if not invisible, grants Glowing. |
 | Warp | If linked bottle was used, teleports you to the bottle's destination without consuming the bottle. Otherwise, no effect. |
 | Mind | Grants "Inspired Reach", which extends your reach by two blocks. |
 | Blaze | Sets you on fire, gives fire resistance, cures frost, and grants "Blazing Rebuke", which makes attackers take fire damage. | 
