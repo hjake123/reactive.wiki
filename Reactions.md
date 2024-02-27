@@ -25,6 +25,8 @@ Occurs when certain adjacent [[Base Powers|Powers#Base Powers]] are present. Eac
 
 In some worlds there also exists a synthesis reaction with no stimulus that forms Verdant out of Vital and Body or, alternatively, Vital out of Verdant and Light.
 
+Finally, combining all three Esoteric Powers causes a synthesis that creates Astral Power.
+
 ### Assimilation
 A Power consumes other Powers. Curse is the main example, having a special assimilation reaction with all Powers, but others do exist. 
 * Vital assimilates Body 
@@ -49,3 +51,4 @@ Uses one or more kinds of Power to cause some effect. Most of the time, these re
 | Foaming | (world specific esoteric) | Gold Symbol | |
 | Grid Break | (world specific esoteric) | Gold Symbol | |
 | Slow Falling | (world specific esoteric) | | Requires Phantom Residue as a catalyst |
+| Creation | Astral, Curse | | See [entry|Astral-Curse Annihilation]. |
