@@ -28,5 +28,7 @@ Acid is made mainly using spider eyes, gunpowder, and Crimson flora, and it is a
 Verdant is the Power of plant life. It's used in making various kinds of vine-like plants, and takes part in a Reaction that grows surrounding plants.
 ### Curse
 Curse is the Power that causes undeath and monster spawning in the darkness. When in a Crucible, it consumes all other kinds of Power. Being exposed to Curse will unlock new entries in the Journal that lead to making the [[Occult Symbol]] and the [[Corrupt Cell|Volt Cell]].
-### Astral (Version 8+ only)
+### Astral 
+```Version 8+ only```
+
 Astral is the opposite of Curse, and represents the accumulated potential capability of the Player and World. It always quickly replenishes itself in the Crucible, overwriting other Powers. It has a notable [[reaction|Astral-Curse Annihilation]] with Curse, and allows you to make the [[Divine Symbol]]
