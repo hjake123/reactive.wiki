@@ -51,4 +51,7 @@ Uses one or more kinds of Power to cause some effect. Most of the time, these re
 | Foaming | (world specific esoteric) | Gold Symbol | |
 | Grid Break | (world specific esoteric) | Gold Symbol | |
 | Slow Falling | (world specific esoteric) | | Requires Phantom Residue as a catalyst |
-| Creation | Astral, Curse | | See [entry|Astral-Curse Annihilation]. |
+
+### Creation
+Annihilating Astral and Curse causes a special Effect Reaction that creates blocks of Unformed Matter in the world.
+todo explain
