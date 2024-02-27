@@ -15,7 +15,7 @@ Though this is the first alphabetically, this is an end-game research. It can on
 To progress, you must synthesize Astral Power. To do this, here's a procedure that works:
 1. Note which Base Power combinations make each Esoteric Power.
 2. Note which Esoteric Power breaks down without electric charge.
-3. Make the first Esoteric Power using Power Bottles, then use a [[Corrupt Cell]] to remove the excess reactants.
+3. Make the first Esoteric Power using Power Bottles, then use a [[Corrupt Cell|Volt Cell]] to remove the excess reactants.
 4. Repeat to add the second Esoteric Power.
 5. Repeat to add the second Esoteric Power. As soon as all three Esoterics are present at once, Astral will appear. 
 
