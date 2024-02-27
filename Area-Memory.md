@@ -27,4 +27,6 @@ Following is a list of every kind of block the Crucible searches for, and what t
    * Allows gathering Light power passively.
 ### Occult Symbol and Wither Skeleton Skull
    * Allows gathering Curse power passively.
+### Divine Symbol
+   * If a Copper Symbol is nearby, causes Curse to be quickly removed from the Crucible.
 
