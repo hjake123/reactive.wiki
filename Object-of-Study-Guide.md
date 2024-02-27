@@ -7,6 +7,20 @@ Using a Bottle on a Crucible with Power inside will void the contents and give y
 
 If, however, you use a Quartz Bottle, the result will be a [[Bottle of Power|Power Bottles]]
 
+# Astral Synthesis
+```Version 8+ only```
+
+Though this is the first alphabetically, this is an end-game research. It can only be unlocked by witnessing Synthesis and then extracting Mind Power using an Occult Symbol. If you are confused by that condition, read on.
+
+To progress, you must synthesize Astral Power. To do this, here's a procedure that works:
+1. Note which Base Power combinations make each Esoteric Power.
+2. Note which Esoteric Power breaks down without electric charge.
+3. Make the first Esoteric Power using Power Bottles, then use a [[Corrupt Cell]] to remove the excess reactants.
+4. Repeat to add the second Esoteric Power.
+5. Repeat to add the second Esoteric Power. As soon as all three Esoterics are present at once, Astral will appear. 
+
+Achieving this opens a Results entry describing [[Divine Symbols]], [[Astral-Curse Annihilation]], and the Eternal Life Sprig.
+
 # Blaze Power
 Designed to teach the [[Area Memory]] mechanic. If a Copper Symbol is near the Crucible, it will attempt to gather Power; the Mounted Blaze Rod will provide it with Blaze Power. You might have to wait for things to be detected before it works, but this method will accumulate Blaze into the Crucible.
 
@@ -42,6 +56,13 @@ Doing the above suspends an 'ender rift' inside the Crucible, which tries to tel
 
 # Nether Portals
 Unlocked by entering the Nether. The narrator in this entry is wrong about what Nether Portals do; see [[Area Memory]] for details.
+
+# Peculiar Circumstance
+```Only present if Pehkui is installed```
+
+Provides a hint towards the Enlargement and Reduction reactions, which change the size of players and other Living Entities around the Crucible. Enlargement is Mind + Body + Verdant, and Reduction is Mind + Body + Acid. Having your size changed unlocks:
+### Peculiar Predicament
+Applying electricity to either of the above formulas will reverse that formula's change in nearby creatures. So, for example, Enlargement + electricity would undo Enlargement, but would not affect normal sized or shrunken creatures.
 
 # Physical Hallucinations
 Provides a method to summon Phantoms: at night, let Mind be consumed by Curse and kill something near the Crucible. Also provides a use for Phantom Membrane: creation of Phantom Residue. On its own, this residue is useless, but if can be used with Verdant Power to summon Slimes, or with an Esoteric Power to catalyze the Slow Fall reaction.
