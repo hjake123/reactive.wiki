@@ -1,5 +1,0 @@
-[[Crucible]]
-
-[[Powers]]
-
-[[Reactions]]
