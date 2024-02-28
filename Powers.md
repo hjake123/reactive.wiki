@@ -9,7 +9,7 @@ In this diagram, we see that the order of Powers (starting at the top) is ```Bla
 
 Dotted lines mean that the pair of Powers will [[annihilate|Reactions]]. Think of them as opposites (like Fire and Water in a more traditional elemental model). In this model, the opposites are Blaze vs Mind, Light vs Soul, and Warp vs Vital.
 
-Solid lines mean that, if you put a [[Volt Cell]] below the [[Crucible]], that pair of Powers can be "synthesized" together into an Esoteric Power. In this situation, Light + Warp, Mind + Soul, and Blaze + Vital are these pairs. Again, which pair makes which Esoteric Power is meant to be discovered. the synthesis reactions are catalogues in your Journal once you observe them, so you don't have to worry about forgetting them.
+Solid lines mean that, if you put a [[Volt Cell]] below the [[Crucible]], that pair of Powers can be "synthesized" together into an Esoteric Power. In this situation, Light + Warp, Mind + Soul, and Blaze + Vital are these pairs. Again, which pair makes which Esoteric Power is meant to be discovered. The synthesis reactions are catalogued in your Journal once you observe them, so you don't have to worry about forgetting them.
 
 Each Base Power has a matching [[Staff of Power|Staves of Power]].
 
