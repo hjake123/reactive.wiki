@@ -53,4 +53,4 @@ Uses one or more kinds of Power to cause some effect. Most of the time, these re
 | Slow Falling | (world specific esoteric) | | Requires Phantom Residue as a catalyst |
 
 ### Creation
-Annihilating Astral and Curse causes a special Effect Reaction that creates blocks of [[Unformed Matter]] in the world in a world-specific arrangement above the Crucible. You can see where it will happen by the spheres of stardust particles. If you aren't seeing any, try clearing some blocks, as they only appear if the site is unobstructed.
+Annihilating Astral and Curse causes a special Effect Reaction that creates blocks of [[Unformed Matter]] in a world-specific arrangement above the Crucible. You can see where it will happen by the spheres of stardust particles. If you aren't seeing any, try clearing some blocks, as they only appear if the site is unobstructed.
