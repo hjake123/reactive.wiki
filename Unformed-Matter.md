@@ -2,7 +2,7 @@ Unformed Matter is the block made by the Creation reaction between Astral and Cu
 
 On random ticks, Unformed Matter will collapse into any of the blocks in the ```reactive:can_be_generated``` tag. There is no further probability weighting; all blocks in the tag are equally likely to result.
 
-If you wish to detect the presence of Unformed Matter, you can use a comparator, since it outputs a constant analog signal of 1.
+If you wish to detect the presence of Unformed Matter, you can use a comparator, since it outputs a constant signal of 1.
 
 | Blocks That Can Be Generated |
 |---|
