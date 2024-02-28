@@ -10,7 +10,7 @@ If, however, you use a Quartz Bottle, the result will be a [[Bottle of Power|Pow
 # Astral Synthesis
 ```Version 8+ only```
 
-Though this is the first alphabetically, this is an end-game research. It can only be unlocked by witnessing Synthesis and then extracting Mind Power using an Occult Symbol. If you are confused by that condition, read on.
+Though this is the first alphabetically, this is an end-game research. It can only be unlocked by witnessing Synthesis and then extracting Mind Power using an Occult Symbol. If you are confused by that condition, I recommend reading a different entry first.
 
 To progress, you must synthesize Astral Power. To do this, here's a procedure that works:
 1. Note which Base Power combinations make each Esoteric Power.
