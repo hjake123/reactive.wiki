@@ -7,7 +7,7 @@ First, craft the Inert Staff of Power. This requires a Crystallized Nether Porta
 
 (There must be at least 50% of that Power for it to count.)
 
-In particular, you need to expose the Inert Staff to the three Esoteric Powers in a specific order. The order is listed in the Journal as "**BLASTING, FOAMING, FALLING**"; this refers to the three reactions those Esoteric Powers can have when a Gold Symbol is near. To solve the puzzle, you must test each Esoteric Power and discover if it causes the Blasting, Foaming, or Falling (Motion Salt) reaction. Then, expose the Inert Staff to the Esoteric Powers in that order.
+In particular, you need to expose the Inert Staff to the three Esoteric Powers in a specific order. The order is listed in the Journal as "**BLASTING, FOAMING, GRID BREAK**"; this refers to the three reactions those Esoteric Powers can have when a Gold Symbol is near. To solve the puzzle, you must test each Esoteric Power and discover if it causes the Blasting, Foaming, or Grid Break (Motion Salt) reaction. Then, expose the Inert Staff to the Esoteric Powers in that order.
 
 <details>
 <summary>Full Example</summary>
