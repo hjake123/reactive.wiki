@@ -19,7 +19,7 @@ To progress, you must synthesize Astral Power. To do this, here's a procedure th
 4. Repeat to add the second Esoteric Power.
 5. Repeat to add the second Esoteric Power. As soon as all three Esoterics are present at once, Astral will appear. 
 
-Achieving this opens a Results entry describing the [[Divine Symbol]], [[Astral-Curse Annihilation]], and the Eternal Life Sprig.
+Achieving this opens a Results entry describing the [[Divine Symbol]], [[Astral-Curse Annihilation|Reactions#creation]], and the Eternal Life Sprig.
 
 # Blaze Power
 Designed to teach the [[Area Memory]] mechanic. If a Copper Symbol is near the Crucible, it will attempt to gather Power; the Mounted Blaze Rod will provide it with Blaze Power. You might have to wait for things to be detected before it works, but this method will accumulate Blaze into the Crucible.
