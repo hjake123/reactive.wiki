@@ -19,7 +19,9 @@ To progress, you must synthesize Astral Power. To do this, here's a procedure th
 2. Note which Esoteric Power breaks down without electric charge.
 3. Make the first Esoteric Power using Power Bottles, then use a [[Corrupt Cell|Volt Cell]] to remove the excess reactants.
 4. Repeat to add the second Esoteric Power.
-5. Repeat to add the second Esoteric Power. As soon as all three Esoterics are present at once, Astral will appear. 
+5. Repeat to add the last Esoteric Power. As soon as all three Esoterics are present at once, Astral will appear.
+
+If you can't quite get the reactions to work out, try using items with less then a full Power Bottle worth of the ingredients for the last Esoteric you make.
 
 Achieving this opens a Results entry describing the [[Divine Symbol]], [[Creation Reaction|Reactions#creation]], and the Eternal Life Sprig.
 
