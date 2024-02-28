@@ -34,7 +34,7 @@ Shoots Blaze fireballs wherever you look. The fireballs will converge on an enti
 ### Living Staff of Power 
 Produces a healing aura while you use it. This aura provides Regeneration and a substantial Health Boost to any living brings within the aura.
 ### Radiant Staff of Power 
-Creates invisible, intangible light sources. Swinging it with left click is the only way to destroy these lights without covering over them. The beam is shoots is also very dangerous to the undead.
+Creates invisible, intangible light sources. Swinging it with left click is the only way to destroy these lights without covering over them. The beam it shoots is also very dangerous to the undead.
 ### Spectral Staff of Power 
 Conjures a cloud of spirits that obliterate living things in their area of effect, including the wielder if the AoE includes them.
 ### Warping Staff of Power 
