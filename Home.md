@@ -4,6 +4,8 @@ The wiki is up-to-date for these versions:
 | 1.19.2-7c | 1.20.1-8 |
 |---|---|
 
+Content that only exists in 1.20.1-8 is labeled with ```Version 8+ only```.
+
 To get started, you can view the [[Player Guide]], or just jump between articles using the sidebar.
 
 If you have a specific question, check the [[FAQ]] first.
