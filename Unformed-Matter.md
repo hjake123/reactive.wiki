@@ -6,7 +6,7 @@ On random ticks, Unformed Matter will collapse into any of the blocks in the ```
 
 If you wish to detect the presence of Unformed Matter, you can use a comparator, since it outputs a constant signal of 1.
 
-| Blocks That Can Be Generated |
+| Can Be Generated Tag Defaults |
 |---|
 | Salt Block |
 | Stone, Dirt, Gravel, Grass, etc. |
