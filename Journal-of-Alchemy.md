@@ -1,7 +1,7 @@
 The Journal of Alchemy is a Patchouli guide book, and the in-game documentation of the mod. It is arranged into four sections, each of which serves a unique purpose. The Journal is made by combining a Book, a Stick, and a Bottle (a reference to the Witch loot table).
 
 ### Guide
-The Guide is the introductory and tutorial section. It introduces the lore of the mod, the concepts of [[Powers]] and [[Reactions]], the steps to make and use the [[Crucible]], and a few hints that will be important later. Also includes some guidance on creating the [[Volt Cell]] and discovering [[Synthesis|Reactions#Synthesis]].
+The Guide is the introductory and tutorial section. It introduces the lore of the mod, the concepts of [[Powers]] and [[Reactions]], the steps to make and use the [[Crucible]], and a few hints that will be important later. Also includes some guidance on creating the [[Volt Cell]] and discovering [[Synthesis|Reactions#Synthesis]]. Some special entries appear here also.
 
 ### Objects of Study
 This is essentially the quest board of the mod. Each entry presents a scenario and asks the player to complete some investigation one of the narrator characters started. Many entries unlock due to advancement progress.
