@@ -1,3 +1,5 @@
+```Version 8+ only```
+
 Unformed Matter is the block made by the Creation reaction between Astral and Curse. 
 
 On random ticks, Unformed Matter will collapse into any of the blocks in the ```reactive:can_be_generated``` tag. There is no further probability weighting; all blocks in the tag are equally likely to result.
