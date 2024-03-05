@@ -15,7 +15,7 @@ Imagine that in your world, these reactions exist:
 
 Esoteric I + Gold Symbol -> Gold Foam
 
-Esoteric II + Gold Symbol -> Motion Salt / Block Fall
+Esoteric II + Gold Symbol -> Motion Salt / Grid Break
 
 Esoteric III + Gold Symbol -> Explosion / Blasting
 
