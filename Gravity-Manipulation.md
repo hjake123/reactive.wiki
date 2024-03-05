@@ -12,7 +12,6 @@ Brewing a Thick Potion with a Secret Scale creates a potion that grants Weightle
 The Gravity Chandelier projects a sphere of weightlessness. Living entities inside are granted Weightless temporarily, and Item Entities are permanently made weightless.
 
 ### Gravity Disruptor
-
 ```Version 8+ only```
 
-The Gravity Disruptor is a beam version of the Chandelier. When powered by Redstone, it projects a 32 block long beam of weightlessness.
+When powered by Redstone, the Gravity Disruptor projects a 32 block long beam of weightlessness.
