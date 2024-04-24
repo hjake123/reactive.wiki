@@ -1,4 +1,4 @@
-Powers are an ingredient that can exist inside the [[Crucible]]. There are fourteen distinct Power types, each of which might interact differently with other Powers or by used in a Transmutation recipe. Each of the Base Powers and Other Powers except for Curse can be captured inside a [[Quartz Bottle|Power Bottles]] for storage and crafting purposes.
+Powers are an ingredient that can exist inside the [[Crucible]]. There are fourteen distinct Power types, each of which might interact differently with other Powers or be used in a Transmutation recipe. Each of the Base Powers and Other Powers except for Curse can be captured inside a [[Quartz Bottle|Power Bottles]] for storage and crafting purposes.
 
 ## Base Powers
 The Base Powers are **Light, Mind, Soul, Blaze, Warp,** and **Vital**. These six powers form a circle, and that circle determines their properties, but their order is world-specific, so the relationships depend on the seed set in your server config (usually your world seed). Take the following as an example:
