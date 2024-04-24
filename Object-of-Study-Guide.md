@@ -108,5 +108,5 @@ See [[Area Memory]].
 Using a Sponge and Warp Power, you can make the Effusive Sponge, which when placed a distance above the Crucible will quickly refill it with water whenever it is empty.
 
 # Water Writing
-Book and Quills behave uniquely when thrown into a Crucible with Mind Power inside. Specifically, if there is a low amount of Mind, the book is emptied of its text and more Mind power is generated. If there is a high amount, the Book has random text added to it, and Mind is consumed.
+Book and Quills behave uniquely when thrown into a Crucible with Mind Power inside. Specifically, if there is a low amount of Mind, the book is emptied of its text and more Mind power is generated. If there is a high amount, the Book has random text added to it, and Mind is consumed. Words written by a mind devoid of thought are prone to move in circles...
 
