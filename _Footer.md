@@ -1,1 +1,1 @@
-_This wiki is work in progress. If you find areas that you were hoping would have more info, please open an issue!_
+_If you find areas that you were hoping would have more info, please open an issue!_
