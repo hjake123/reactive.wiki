@@ -4,6 +4,9 @@ By clicking a Crucible that has at least 38% its capacity of some Power inside i
 
 Aside from long-term storage of Powers and repairing the [[Staves of Power]], many Bottles have their own purpose.
 
+`Version 8+ only`
+Power Bottles can be placed into the world as blocks. Up to three bottles of one type can exist in one block space, and they can be placed along the X or Z axis.
+
 ### Bottle of Acid
 Needed to craft a [[Volt Cell]], and can be used to make an [[Acid Bucket]].
 
