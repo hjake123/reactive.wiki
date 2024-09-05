@@ -39,6 +39,7 @@ One power converts into one or more other Powers.
 Depending on the world, Warp decomposes to Soul with the stimuli from an End Crystal, or vice versa. Also, without electric charge, a random one of the Esoteric Powers will decompose back into its component Base Powers.
 
 ```Version 9+ only```
+
 Omen decomposes into Soul and Curse under a Golden Symbol, and instantly changes to Soul if exposed to Blaze.
 
 ### Effect
