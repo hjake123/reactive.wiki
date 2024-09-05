@@ -22,4 +22,5 @@ Using some [[Power Bottle|Power Bottles]] on the Divine Symbol will 'donate' the
 | Blaze | Sets you on fire, gives fire resistance, cures frost, and grants "Blazing Rebuke", which makes attackers take fire damage. | 
 
 ```Version 9+ only```
+
 The Warp Donation effect has been changed due to the addition of the Rending Plinth. Now donating Warp grants "Uncanny Step", which raises your step height to 1.5 blocks.
