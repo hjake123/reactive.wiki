@@ -6,6 +6,8 @@ The wiki is up-to-date for these versions:
 
 Content that only exists in 1.20.1-8 or beyond is labeled with ```Version 8+ only```.
 
+Content that only exists in 1.21.1-9 or beyond is labeled with ```Version 9+ only```.
+
 To get started, you can view the [[Player Guide]], or just jump between articles using the sidebar.
 
 If you have a specific question, check the [[FAQ]] first.
