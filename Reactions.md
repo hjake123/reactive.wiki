@@ -44,24 +44,24 @@ Omen decomposes into Soul and Curse under a Golden Symbol, and instantly changes
 
 ### Effect
 Uses one or more kinds of Power to cause some effect. Most of the time, these reactions consume their requisite Power, but some do not.
-| Reaction | Reagents | Stimuli | Note |
-|---|---|---|---|
-| Growth | Verdant, Mind | Gold Symbol | |
-| Flamethrower | Blaze | Gold Symbol | Does not consume power. |
-| Levitation | Light | End Crystal | Does not consume power. |
-| Sunlight | Light | Gold Symbol | |
-| Immobilization | Warp, Verdant | No Electric Charge | |
-| Blasting (Explosion) | (world specific esoteric) | Gold Symbol | |
-| Foaming | (world specific esoteric) | Gold Symbol | |
-| Grid Break | (world specific esoteric) | Gold Symbol | |
-| Slow Falling | (world specific esoteric) |  | Requires Phantom Residue as a catalyst |
-| Enlargement | Mind, Body, Verdant | No Electric Charge | Pekhui compat until version 9+ |
-| Enlargement Reversal | Mind, Body, Verdant | Electric Charge | Pekhui compat until version 9+ |
-| Reduction | Mind, Body, Acid | No Electric Charge | Pekhui compat until version 9+ |
-| Reduction Reversal | Mind, Body, Acid | Electric Charge | Pekhui compat until version 9+ |
-| Chomp | Omen |  | Requires Iron Ingot as a catalyst; Added in version 9 |
-| Wind Bomb | Flow | (not properly sealed) | Added in version 9 |
-| Lightning | Flow, Light | Electric Charge | Added in version 9 |
+| Reaction | Reagents | Stimuli | Note | Version |
+|---|---|---|---|---|
+| Growth | Verdant, Mind | Gold Symbol | | |
+| Flamethrower | Blaze | Gold Symbol | Does not consume power. | |
+| Levitation | Light | End Crystal | Does not consume power. | |
+| Sunlight | Light | Gold Symbol | | |
+| Immobilization | Warp, Verdant | No Electric Charge | | |
+| Blasting (Explosion) | (world specific esoteric) | Gold Symbol | | |
+| Foaming | (world specific esoteric) | Gold Symbol | | |
+| Grid Break | (world specific esoteric) | Gold Symbol | | |
+| Slow Falling | (world specific esoteric) |  | Requires Phantom Residue as a catalyst | |
+| Enlargement | Mind, Body, Verdant | No Electric Charge |  |Pekhui compat until version 9+|
+| Enlargement Reversal | Mind, Body, Verdant | Electric Charge | | Pekhui compat until version 9+ |
+| Reduction | Mind, Body, Acid | No Electric Charge | | Pekhui compat until version 9+ |
+| Reduction Reversal | Mind, Body, Acid | Electric Charge | | Pekhui compat until version 9+ |
+| Chomp | Omen |  | Requires Iron Ingot as a catalyst | Added in version 9 |
+| Wind Bomb | Flow | (not properly sealed) | | Added in version 9 |
+| Lightning | Flow, Light | Electric Charge | | Added in version 9 |
 
 ### Creation
 ```Version 8+ only```
