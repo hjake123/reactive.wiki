@@ -36,5 +36,3 @@ This measurement is a list of all possible Reactions with the current combinatio
 
 If the Crucible's [[Integrity|Crucible#integrity]] is below 85, the message ```CRUCIBLE INTEGRITY VIOLATION``` is appended above either output.
 
-```Before version 9:```
-
