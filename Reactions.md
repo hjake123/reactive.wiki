@@ -38,6 +38,9 @@ One power converts into one or more other Powers.
 
 Depending on the world, Warp decomposes to Soul with the stimuli from an End Crystal, or vice versa. Also, without electric charge, a random one of the Esoteric Powers will decompose back into its component Base Powers.
 
+```Version 9+ only```
+Omen decomposes into Soul and Curse under a Golden Symbol, and instantly changes to Soul if exposed to Blaze.
+
 ### Effect
 Uses one or more kinds of Power to cause some effect. Most of the time, these reactions consume their requisite Power, but some do not.
 | Reaction | Reagents | Stimuli | Note |
@@ -51,6 +54,12 @@ Uses one or more kinds of Power to cause some effect. Most of the time, these re
 | Foaming | (world specific esoteric) | Gold Symbol | |
 | Grid Break | (world specific esoteric) | Gold Symbol | |
 | Slow Falling | (world specific esoteric) | | Requires Phantom Residue as a catalyst |
+| Enlargement | Mind, Body, Verdant | No Electric Charge | Pekhui compat until version 9+ |
+| Enlargement Reversal | Mind, Body, Verdant | Electric Charge | Pekhui compat until version 9+ |
+| Reduction | Mind, Body, Acid | No Electric Charge | Pekhui compat until version 9+ |
+| Reduction Reversal | Mind, Body, Acid | Electric Charge | Pekhui compat until version 9+ |
+| Wind Bomb| Flow | (not properly sealed) | Added in version 9 |
+| Lightning | Flow, Light | Electric Charge | Added in version 9 |
 
 ### Creation
 ```Version 8+ only```
