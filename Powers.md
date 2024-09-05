@@ -1,4 +1,4 @@
-Powers are an ingredient that can exist inside the [[Crucible]]. There are fourteen distinct Power types, each of which might interact differently with other Powers or be used in a Transmutation recipe. Each of the Base Powers and Other Powers except for Curse can be captured inside a [[Quartz Bottle|Power Bottles]] for storage and crafting purposes.
+Powers are an ingredient that can exist inside the [[Crucible]]. There are sixteen distinct Power types, each of which might interact differently with other Powers or be used in a Transmutation recipe. Each of the Base Powers and Other Powers except for Curse can be captured inside a [[Quartz Bottle|Power Bottles]] for storage and crafting purposes.
 
 ## Base Powers
 The Base Powers are **Light, Mind, Soul, Blaze, Warp,** and **Vital**. These six powers form a circle, and that circle determines their properties, but their order is world-specific, so the relationships depend on the seed set in your server config (usually your world seed). Take the following as an example:
@@ -32,3 +32,11 @@ Curse is the Power that causes undeath and monster spawning in the darkness. Whe
 ```Version 8+ only```
 
 Astral is the opposite of Curse, and represents the accumulated potential capability of the Player and World. It always quickly replenishes itself in the Crucible, overwriting other Powers. It has a notable [[reaction|Reactions#creation]] with Curse, and allows you to make the [[Divine Symbol]]
+### Flow
+```Version 9+ only```
+
+Flow is the power that Breezes are made of, and represents wind. It's considered a form of Light, and breaks down into light unless specially warded.
+### Omen
+```Version 9+ only```
+
+Omen is a corrupted form of Soul which is yielded from Soul Sand and Ominous Bottles. It is mainly useful for its ability to be split into Soul.
