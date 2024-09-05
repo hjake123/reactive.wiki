@@ -62,7 +62,7 @@ Doing the above suspends an 'ender rift' inside the Crucible, which tries to tel
 Unlocked by entering the Nether. The narrator in this entry is wrong about what Nether Portals do; see [[Area Memory]] for details.
 
 # Peculiar Circumstance
-```Only present if Pehkui is installed```
+```Only present if Pehkui is installed until version 9+```
 
 Provides a hint towards the Enlargement and Reduction reactions, which change the size of players and other Living Entities around the Crucible. Enlargement is Mind + Body + Verdant, and Reduction is Mind + Body + Acid. Having your size changed unlocks:
 ### Peculiar Predicament
