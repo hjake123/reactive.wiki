@@ -14,7 +14,7 @@ Following is a list of every kind of block the Crucible searches for, and what t
 ### Gold Symbol
    * Acts as a Stimulus for various reactions.
 ### Inert Staff of Power
-   * Responds to released Power if the Crucible is emptied while it is nearby.
+   * Responds to released Power if the Crucible is emptied while it is nearby. See [[Staves of Power]].
 ### Mounted Blaze Rod
    * Allows gathering of Blaze power.
    * Causes summoned spirits to instead be Blazes.
