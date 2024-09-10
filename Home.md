@@ -12,4 +12,7 @@ To get started, you can view the [[Player Guide]], or just jump between articles
 
 If you have a specific question, check the [[FAQ]] first.
 
+For config and recipe format information, see the [README](https://github.com/hjake123/reactive/blob/1.21/README.md).
+For KubeJS integration information, see the [KUBEJS](https://github.com/hjake123/reactive/blob/1.21/KUBEJS.md) file.
+
 
