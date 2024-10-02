@@ -1,7 +1,7 @@
 Welcome to the Reactive Alchemy wiki! This will serve as an out-of-game reference for all of the features of the mod. Note that since this mod is based on the concept of discovering things in-game, there will be "spoilers" for the normal progression of the guide book. 
 
 The wiki is up-to-date for these versions:
-| 1.19.2-7e | 1.20.1-8f | 1.21.1-9a |
+| 1.19.2-7e | 1.20.1-8f | 1.21.1-9c |
 |---|---|---|
 
 Content that only exists in 1.20.1-8 or beyond is labeled with ```Version 8+ only```.
