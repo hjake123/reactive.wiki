@@ -1,4 +1,4 @@
-**This item changed significantly in versions 1.20.1-8g and 9+. Information about it before this version can now be found [[here|Litmus Paper (before version 9)]].**
+**This item changed significantly in versions 1.20.1-8g and 9+. Information about it before this version can now be found [[here|Litmus Paper (before multi status update)]].**
 
 Litmus Paper is used to measure the status of the Crucible. To use it, click on a Crucible, then click on anything else including the air to get the report to enter your chat.
 
