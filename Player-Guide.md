@@ -10,10 +10,10 @@
 9. Try to make the [[Staves of Power]]
 
 ## Powers
-Reactive introduces a new kind of ingredient, [[Powers]], which you can think of as elemental kinds of energy. There are thirteen total powers, which are categorized into:
+Reactive introduces a new kind of ingredient, [[Powers]], which you can think of as elemental kinds of energy. There are fifteen total powers, which are categorized into:
 * Base Powers (6 total)
 * Esoteric Powers (3 total)
-* Other / Mundane Powers (3 total)
+* Other / Mundane Powers (5 total)
 * Curse (unique)
 
 Each Power is meant to represent one kind of magic or energy that is important to the vanilla Minecraft world. Soul, for instance, is blue and is what powers soul campfires, the Warden, etc.
