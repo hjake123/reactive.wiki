@@ -10,4 +10,4 @@ Simply click with the Bottle of Warp while you are in the dimension it was creat
 
 ```Version 9+ only```
 
-If you use a Linked Bottle of Warp on a Rending Plinth, it will create an End Gateway above the Plinth to your destination. This effectively creates a permanent one-way portal.
+If you use a Linked Bottle of Warp on a [[Rending Plinth]], it will create an End Gateway above the Plinth to your destination. This effectively creates a permanent one-way portal.
