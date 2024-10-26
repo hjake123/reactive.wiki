@@ -35,7 +35,7 @@ Astral is the opposite of Curse, and represents the accumulated potential capabi
 ### Flow
 ```Version 9+ only```
 
-Flow is the power that Breezes are made of, and represents wind. It's considered a form of Light, and breaks down into light unless specially warded.
+Flow is the power that Breezes are made of, and represents wind. It's considered a form of Light, and breaks down into light unless specially warded. It allows you to make the [[Vortex Stone]].
 ### Omen
 ```Version 9+ only```
 
