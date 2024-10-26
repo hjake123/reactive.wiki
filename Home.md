@@ -18,6 +18,6 @@ For config and recipe format information, see the [README](https://github.com/hj
 
 ```Version 9+ only``` For KubeJS integration information, see the [KUBEJS](https://github.com/hjake123/reactive/blob/1.21/KUBEJS.md) file.
 
-```Version 9c+ only``` For the `/reactive` command structure, see [[`/reactive`]].
+```Version 9c+ only``` For the `/reactive` command structure, see [[Command]].
 
 
