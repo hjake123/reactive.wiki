@@ -47,8 +47,8 @@ Uses one or more kinds of Power to cause some effect. Most of the time, these re
 | Reaction | Reagents | Stimuli | Note | Version |
 |---|---|---|---|---|
 | Growth | Verdant, Mind | Gold Symbol | | |
-| Flamethrower | Blaze | Gold Symbol | Does not consume power. | |
-| Levitation | Light | End Crystal | Does not consume power. | |
+| Flamethrower | Blaze | Gold Symbol | Does not consume power | |
+| Levitation | Light | End Crystal | Does not consume power | |
 | Sunlight | Light | Gold Symbol | | |
 | Immobilization | Warp, Verdant | No Electric Charge | | |
 | Blasting (Explosion) | (world specific esoteric) | Gold Symbol | | |
