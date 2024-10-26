@@ -4,7 +4,7 @@ The Volt Cell is a device made using [[Bottles of Acid|Power Bottles]] which ele
 
 Electric stimulation is needed for certain [[Reactions]], which is the Volt Cell's main utility.
 
-It can also charge [[Motion Salt Blocks|Displacement]], which activates their displacement ability.
+It can also charge [[Motion Salt Blocks|Displacement]], which activates their displacement ability, as well as [[Mnemonic Bulbs|Mnemonic Bulb]], which causes them to repeat their stored sequence of signals.
 
 ### Corrupt Cell
 By Transmuting a Volt Cell with Curse, a Corrupt Cell is made.
