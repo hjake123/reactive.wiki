@@ -55,10 +55,10 @@ Uses one or more kinds of Power to cause some effect. Most of the time, these re
 | Foaming | (world specific esoteric) | Gold Symbol | | |
 | Grid Break | (world specific esoteric) | Gold Symbol | | |
 | Slow Falling | (world specific esoteric) |  | Requires Phantom Residue as a catalyst | |
-| Enlargement | Mind, Body, Verdant | No Electric Charge |  |Pekhui compat until version 9+|
-| Enlargement Reversal | Mind, Body, Verdant | Electric Charge | | Pekhui compat until version 9+ |
-| Reduction | Mind, Body, Acid | No Electric Charge | | Pekhui compat until version 9+ |
-| Reduction Reversal | Mind, Body, Acid | Electric Charge | | Pekhui compat until version 9+ |
+| Enlargement | Mind, Body, Verdant | No Electric Charge |  |Pekhui compat until version 9 |
+| Enlargement Reversal | Mind, Body, Verdant | Electric Charge | | Pekhui compat until version 9 |
+| Reduction | Mind, Body, Acid | No Electric Charge | | Pekhui compat until version 9 |
+| Reduction Reversal | Mind, Body, Acid | Electric Charge | | Pekhui compat until version 9 |
 | Chomp | Omen |  | Requires Iron Ingot as a catalyst | Added in version 9 |
 | Wind Bomb | Flow | (not properly sealed) | | Added in version 9 |
 | Lightning | Flow, Light | Electric Charge | | Added in version 9 |
