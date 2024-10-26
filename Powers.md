@@ -31,7 +31,7 @@ Curse is the Power that causes undeath and monster spawning in the darkness. Whe
 ### Astral 
 ```Version 8+ only```
 
-Astral is the opposite of Curse, and represents the accumulated potential capability of the Player and World. It always quickly replenishes itself in the Crucible, overwriting other Powers. It has a notable [[reaction|Reactions#creation]] with Curse, and allows you to make the [[Divine Symbol]]
+Astral is the opposite of Curse, and represents the accumulated potential capability of the Player and World. It always quickly replenishes itself in the Crucible, overwriting other Powers. It has a notable [[reaction|Reactions#creation]] with Curse, and allows you to make the [[Divine Symbol]] and [[Rending Plinth]]
 ### Flow
 ```Version 9+ only```
 
