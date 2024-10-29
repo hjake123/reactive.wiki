@@ -1,4 +1,4 @@
-`Version 9+ only`
+`Game version 1.21+ only`
 
 The Vortex Stone is an enchanted piece of ice that allows the player to fling themselves through the air.
 
