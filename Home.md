@@ -1,12 +1,10 @@
 Welcome to the Reactive Alchemy wiki! This will serve as an out-of-game reference for all of the features of the mod. Note that since this mod is based on the concept of discovering things in-game, there will be "spoilers" for the normal progression of the guide book. 
 
 The wiki is up-to-date for these [versions](Versioning):
-| `1.19.2-7e` | `1.20.1-8i` | `1.21.1-9j` |
+| `1.19.2-7e` | `1.20.1-9j` | `1.21.1-9j` |
 |---|---|---|
 
-Content that only exists in `1.20.1-8` or beyond is labeled with ```Version 8+ only```.
-
-Content that only exists in `1.21.1-9` or beyond is labeled with ```Version 9+ only```.
+Some content only exists in a specific version. Content that exists only in certain mod release versions is marked using `Version N+ only`, where N is the major release number that adds that feature. Content that only exists in releases for a particular Minecraft version is marked using `Game version 1.X.Y` instead.
 
 To get started, you can view the [[Player Guide]], or just jump between articles using the sidebar.
 
