@@ -33,10 +33,10 @@ Curse is the Power that causes undeath and monster spawning in the darkness. Whe
 
 Astral is the opposite of Curse, and represents the accumulated potential capability of the Player and World. It always quickly replenishes itself in the Crucible, overwriting other Powers. It has a notable [[reaction|Reactions#creation]] with Curse, and allows you to make the [[Divine Symbol]] and [[Rending Plinth]].
 ### Flow
-```Version 9+ only```
+```Game version 1.21+ only```
 
 Flow is the power that Breezes are made of, and represents wind. It's considered a form of Light, and breaks down into light unless specially warded. It allows you to make the [[Vortex Stone]].
 ### Omen
-```Version 9+ only```
+```Game version 1.21+ only```
 
 Omen is a corrupted form of Soul which is yielded from Soul Sand and Ominous Bottles. It is mainly useful for its ability to be split into Soul.
