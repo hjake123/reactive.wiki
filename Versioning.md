@@ -2,7 +2,7 @@ This mod uses a fairly simple version numbering scheme. In general, version numb
 
 # `MC_VERSION-Mm.x`
 
-`MC_VERSION` is the version of the game the mod works with (as in most mods).
+`MC_VERSION` is the version of the game (the 'game version' below) that the mod works with (as in most mods).
 
 `M` is the major release version. The major release is advanced when I add some substantial new content to the mod, such as new blocks, items, or mechanics. A few months ago, I increased this number more frequently then I do now, which reflects the change in general development pace the mod has experienced.
 
