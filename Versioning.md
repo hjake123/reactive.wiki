@@ -1,6 +1,6 @@
 This mod uses a fairly simple version numbering scheme. In general, version numbers take the form:
 
-`MC_VERSION-Mm.x`
+# `MC_VERSION-Mm.x`
 
 `MC_VERSION` is the version of the game the mod works with (as in most mods).
 
