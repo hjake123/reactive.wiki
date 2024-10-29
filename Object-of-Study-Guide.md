@@ -31,11 +31,13 @@ Designed to teach the [[Area Memory]] mechanic. If a Copper Symbol is near the C
 Switching the Mounted Blaze Rod for an End Rod does the same, except for Light Power.
 
 # Chill Down the Spine
+```Game version 1.21+ only```
 Requires that you have either had the Bad Omen effect or picked up an Omen Bottle (for example from a pillager raid). 
 
 Hints about the "Chomp" reaction and two ways to get Soul from Omen. Place a Gold Symbol near the Crucible while Omen is inside to unlock "Terrible Suspension". 
 
 ### Terrible Suspension
+```Game version 1.21+ only```
 
 Drops hints about Curse for those who haven't already discovered it. Then provides a short 'poem', which hints to use Blaze to purify Omen. If you do this, you will find that the Omen is near-instantly converted to Soul. This easier source of Soul was the goal of this research line.
 
@@ -120,8 +122,12 @@ Using a Sponge and Warp Power, you can make the Effusive Sponge, which when plac
 Book and Quills behave uniquely when thrown into a Crucible with Mind Power inside. Specifically, if there is a low amount of Mind, the book is emptied of its text and more Mind power is generated. If there is a high amount, the Book has random text added to it, and Mind is consumed. Words written by a mind devoid of thought are prone to move in circles...
 
 # Wind Charges
+```Game version 1.21+ only```
+
 A diary-entry style section that gives some lore about the Trial Chambers, and then hints to try to dissolve a Wind Charge. It goes on to elaborate that this will not work, and hints to place a Mounted Breeze Rod onto the "blue particle" that appears when you dissolve a Wind Charge. This is a breeze-related particle effect that will appear in the air somewhere around the Crucible at a set location. Find it and place a Mounted Breeze Rod there. Then add another Wind Charge to unlock "Capture The Breeze"
 
 ### Capture The Breeze
+```Game version 1.21+ only```
+
 This entry hints that you should add more Breeze Rods where the particles are leading when you continue to dissolve Wind Charges. Do that. Once you have at most three placed in the proper location, the next Wind Charge you add will not cause an explosion, and you will have "sealed" the Flow Power into the Crucible. This unlocks a Results entry about what you can do with this new Power type.
 
