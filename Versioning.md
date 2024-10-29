@@ -8,6 +8,6 @@ This mod uses a fairly simple version numbering scheme. In general, version numb
 
 `m` is the minor version as a letter. The minor version is advanced by every non-major update. This has included patches that affect only some ports of the mod, meaning that sometimes `1.19.2-Mm` and `1.20.1-Mm` did not indicate versions with the same content. This situation will be represented using the `x` component from now on.
 
-`x` was added on 2024-10-29 and is a game-version-specific patch marker. Different branches of the mod for different game versions might have different game-version-specific patch numbers while having the same general content if, for example, a bug affecting only one game version is found and patched.
+`x` is a game-version-specific patch marker. Different branches of the mod for different game versions might have different game-version-specific patch numbers while having the same general content if, for example, a bug affecting only one game version is found and patched.
 
 In general, you can expect that the mod's features will be very similar between two releases if the `Mm` component of the version number is the same.
