@@ -14,6 +14,7 @@ A: That's Curse! It comes from Soul Sand, Rotten Flesh, and killing undead near 
 Q: _Then how do I get Soul power?!_
 
 A: Prismarine and Sculk are prime sources.
+***
 Q: _I became huge/small from just messing around! Help!_
 
 A: You've managed to stumble into the Enlargement or Reduction reaction. The way to change back is documented in "Peculiar Predicament". You can follow [this link](https://github.com/hjake123/reactive/wiki/Object-of-Study-Guide#peculiar-circumstance) to find the puzzle solution and get back to your normal size. 
