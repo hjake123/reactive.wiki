@@ -39,7 +39,7 @@ A: That's correct. 1.18.2 was only ever supported as a 1.19.2 backport. I'll sti
 ***
 Q: _I'm in 1.19.2, why don't I have all the new stuff?_
 
-A: I don't play on version 1.19.2 anymore, and there were some large changes in the codebase between then and now, so that version is also on 'critical issues only' support. I'm one person, and I can't maintain too many distinct versions at once. If you're a mod developer and want to help improve, well, any version but that include this one, reach out to me or send a Pull Request.
+A: I don't play on version 1.19.2 anymore, and there were some large changes in the codebase between then and now, so that version is also on 'critical issues only' support. I'm one person, and I can't maintain too many distinct versions at once. If you're a mod developer and want to help improve, that or any version, reach out to me or send a Pull Request.
 ***
 Q: _Can I add my own Powers/Reactions for my modpack?_
 
