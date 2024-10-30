@@ -7,6 +7,12 @@ Q: _How do I get Blaze into the Crucible?_
 
 A: Place a Copper Symbol and a Mounted Blaze Rod near the Crucible, and leave it for a while.
 ***
+Q: _I became huge/small from just messing around! Help!_
+
+A: You've managed to stumble into the Enlargement or Reduction reaction. The way to change back is documented in "Peculiar Predicament". You can follow [this link](https://github.com/hjake123/reactive/wiki/Object-of-Study-Guide#peculiar-circumstance) to find the puzzle solution and get back to your normal size. 
+
+If you need to do it NOW, your size is controlled by Pehkui in 1.20.1 and the `minecraft:scale` and `minecraft:step_height` attributes in 1.21, so you can change those manually with cheats to return to normal. If you don't like this mechanic, you can disable the relevant reactions in the server config (or, on 1.20.1, remove Pehkui).
+***
 Q: _What's the black stuff in the Crucible, and where did it come from?_
 
 A: That's Curse! It comes from Soul Sand, Rotten Flesh, and killing undead near the Crucible. If it shows up unexpectedly often, an Iron Symbol might be a good investment...
@@ -14,12 +20,6 @@ A: That's Curse! It comes from Soul Sand, Rotten Flesh, and killing undead near 
 Q: _Then how do I get Soul power?!_
 
 A: Prismarine and Sculk are prime sources.
-***
-Q: _I became huge/small from just messing around! Help!_
-
-A: You've managed to stumble into the Enlargement or Reduction reaction. The way to change back is documented in "Peculiar Predicament". You can follow [this link](https://github.com/hjake123/reactive/wiki/Object-of-Study-Guide#peculiar-circumstance) to find the puzzle solution and get back to your normal size. 
-
-If you need to do it NOW, your size is controlled by Pehkui in 1.20.1 and the `minecraft:scale` and `minecraft:step_height` attributes in 1.21, so you can change those manually with cheats to return to normal. If you don't like this mechanic, you can disable the relevant reactions in the server config (or, on 1.20.1, remove Pehkui).
 ***
 Q: _I'm playing UniversIO, how do I do anything?_
 
@@ -35,7 +35,23 @@ A: Oh no! Please submit an issue here, I'll check and let you know as soon as I'
 ***
 Q: _I'm in 1.18.2, and my mod looks different to what's in this wiki!_
 
-A: That's correct. 1.18.2 is currently many months behind on development since I don't play that version anymore. I'll still fix crashing issues, but otherwise that version is not being supported. If you ask nicely or repeatedly enough, maybe I would attempt a backport. 
+A: That's correct. 1.18.2 was only ever supported as a 1.19.2 backport. I'll still fix crashing issues, but otherwise that version is not being supported.
+***
+Q: _I'm in 1.19.2, why don't I have all the new stuff?_
+
+A: I don't play on version 1.19.2 anymore, and there were some large changes in the codebase between then and now, so that version is also on 'critical issues only' support. I'm one person, and I can't maintain too many distinct versions at once. If you're a mod developer and want to help improve, well, any version but that include this one, reach out to me or send a Pull Request.
+***
+Q: _Can I add my own Powers/Reactions for my modpack?_
+
+A: Yes! (But only if you install KubeJS). 
+
+Starting in version 9 (on both 1.20.1 and 1.21), there is KubeJS integration that allows for modpack makers to add new Powers, Reactions, and Special Cases (unique things that happen when an item is dissolved or the crucible is emptied) using KubeJS scripting. 
+
+For more information, see [KUBEJS.md](https://github.com/hjake123/reactive/blob/1.21/KUBEJS.md).
+***
+Q: _I want to make an addon mod, where's your Maven?_
+
+A: At the time of writing, I don't use a Maven or expose a code-level API, so if you're serious about this please contact me directly! I would love to help get you started. Until then, I probably won't host my artifacts anywhere but CurseForge and Modrinth. You can use CurseMaven or the Modrinth equivalent if you really want to.
 ***
 Q: _I want to talk to you specifically about something!_
 
