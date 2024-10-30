@@ -4,6 +4,7 @@ To get started, you can view the [[Player Guide]], or just jump between articles
 
 If you have a specific question, check the [[FAQ]] first.
 
+## How up to date is this?
 The wiki is up-to-date for these [versions](Versioning):
 | `1.19.2-7e` | `1.20.1-9j` | `1.21.1-9j` |
 |---|---|---|
