@@ -47,7 +47,7 @@ A: Yes! (But only if you install KubeJS).
 
 Starting in version 9 (on both 1.20.1 and 1.21), there is KubeJS integration that allows for modpack makers to add new Powers, Reactions, and Special Cases (unique things that happen when an item is dissolved or the crucible is emptied) using KubeJS scripting. 
 
-For more information, see [KUBEJS.md](https://github.com/hjake123/reactive/blob/1.21/KUBEJS.md).
+For more information, see [KUBEJS.md](https://github.com/hjake123/reactive/blob/1.21/KUBEJS.md) or [1.20.1 KUBEJS.md](https://github.com/hjake123/reactive/blob/1.20.1/KUBEJS.md). These files are very similar, but 1.20.1 has a different power registry.
 ***
 Q: _I want to make an addon mod, where's your Maven?_
 
