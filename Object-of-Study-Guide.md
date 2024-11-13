@@ -101,6 +101,9 @@ Killing creatures near the Crucible adds (world specific; 1.8% - 3.8%) Vital Pow
 * Piglins and Hoglins
 * Monsters (Spiders, Creepers, etc.)
 
+`After 9l`
+The yields have been changed, and now depend on the encode id (e.g. `minecraft:creeper`) of the entity being sacrificed. A normal sacrifice now yields (world specific for each entity; 3.75% - 7.5%), while strong sacrifices vary depending on which category is the strong one in your world. The minimum yield from a strong sacrifice is 12.5%, and the maximum is 37.5%.
+
 # Something That Spreads
 Unlocked by sneaking near a Sculk Sensor. Gives some fluff about Sculk, and reveals that a Sculk Catalyst will have special behavior when placed inside a Crucible. This behavior is as follows:
 * If they are exposed to Vital, it is converted to Soul (which is somewhat lossly)
