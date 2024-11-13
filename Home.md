@@ -19,6 +19,8 @@ For config and recipe format information, see the [README](https://github.com/hj
 
 ```Version 9c+ only``` For the `/reactive` command structure, see [[Command]].
 
+For a complete changelog, see the Modrinth page's [changelog](https://modrinth.com/mod/reactive/changelog) tab.
+
 ## Mod Pages
 [Curseforge](https://www.curseforge.com/minecraft/mc-mods/reactive) 
 
