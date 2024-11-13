@@ -15,11 +15,11 @@ Some content only exists in a specific version. Content that exists only in cert
 
 For config and recipe format information, see the [README](https://github.com/hjake123/reactive/blob/1.21/README.md).
 
+For a complete changelog, see the Modrinth page's [changelog](https://modrinth.com/mod/reactive/changelog) tab.
+
 ```Version 9+ only``` For KubeJS integration information, see the [KUBEJS](https://github.com/hjake123/reactive/blob/1.21/KUBEJS.md) file.
 
 ```Version 9c+ only``` For the `/reactive` command structure, see [[Command]].
-
-For a complete changelog, see the Modrinth page's [changelog](https://modrinth.com/mod/reactive/changelog) tab.
 
 ## Mod Pages
 [Curseforge](https://www.curseforge.com/minecraft/mc-mods/reactive) 
