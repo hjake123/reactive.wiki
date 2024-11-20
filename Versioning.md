@@ -12,6 +12,8 @@ This mod uses a system very similar to [semantic versioning](https://semver.org/
 
 `PATCH` is the patch version. This is advanced by bug fixes and internal changes. This part of the version might not be synchronized between different game version branches of the mod, as some game versions may need to be updated faster then others.
 
+The major release version might seem high, since I chose not to reserve it for complete rewrites like some projects do. You can imagine an invisible `1.` in front of the given version number if you're used to the first number being a total project rewrite version.
+
 # Before 9.13.0
 
 This mod used to use a custom version numbering scheme. In general, past version numbers took the form:
