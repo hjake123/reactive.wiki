@@ -6,7 +6,7 @@ If you have a specific question, check the [[FAQ]] first.
 
 ## How up-to-date is this?
 The wiki is up-to-date for these [versions](Versioning):
-| `1.19.2-7e` | `1.20.1-9.13.x` | `1.21.1-9.13.x` |
+| `1.19.2-7e` | `1.20.1-9.13` | `1.21.1-9.13` |
 |---|---|---|
 
 Some content only exists in a specific version. Content that exists only in certain mod release versions is marked using `Version N+ only`, where `N` is the release number that adds that feature. Content that only exists in releases for a particular Minecraft version is marked using `Game version 1.X(.Y)+ only` instead.
