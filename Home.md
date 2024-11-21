@@ -21,7 +21,7 @@ For a complete changelog, see the Modrinth page's [changelog](https://modrinth.c
 
 ```Version 9c+ only``` For the `/reactive` command structure, see [[Command]].
 
-## Mod Pages
+## Download Pages
 [Curseforge](https://www.curseforge.com/minecraft/mc-mods/reactive) 
 
 [Modrinth](https://modrinth.com/mod/reactive)
