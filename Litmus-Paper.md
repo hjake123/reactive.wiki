@@ -19,7 +19,7 @@ When there are no powers, this list reads 'WATER', to signal that there's just p
 ### Reaction Status Measurement
 A typical reaction status measurement looks something like this:
 ```
--- Measurement --
+-- Reactions --
 Unknown Reaction Missing Stimulus
 Luminous Ring Reacting
 ```
