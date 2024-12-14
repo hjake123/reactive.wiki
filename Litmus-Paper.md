@@ -1,8 +1,31 @@
 **This item changed significantly in versions `1.20.1-8g` and 9+. Information about it before these versions can now be found [[here|Litmus Paper (prior)]].**
 
-Litmus Paper is used to measure the status of the Crucible. To use it, click on a Crucible, then click on anything else including the air to get the report to enter your chat.
+Litmus Paper is used to measure the status of the Crucible.
 
-There are two kinds of measurements that Litmus Paper can produce. If you right-click without sneaking, you will see the Power measurement, and if you right-click while sneaking, you will see the Reaction Status measurement.
+## Obtaining
+
+Litmus Paper is crafted in by putting Paper into a Crucible with Mind Power. Since you can't measure Powers without it, refer to the Journal for hints as to what might provide that Power, or use JEI.
+
+## Usage
+
+`9.14+ only`
+
+Litmus Paper presents this screen when you click a Crucible with it
+
+![litmus_gui](https://github.com/user-attachments/assets/1ebc58ce-38dd-492d-b8ef-dcea7ca6c35f)
+
+
+
+The measurement is also saved to the item, and can be called back up by clicking it again elsewhere.
+Configuration options exist to disable colorization of the text and (separately) to disable the GUI altogether -- this sends the measurement text to the in-game chat instead.
+
+`Prior to 9.14`
+
+Clicking on a Crucible takes a measurement and saves it to the Litmus Paper. Then, clicking on anything else will send the measurement in chat.
+
+If you right-click without sneaking, you will see the Power measurement, and if you right-click while sneaking, you will see the Reaction Status measurement.
+
+## How to read the measurement
 
 ### Power Measurement
 A typical power measurement looks something like this:
