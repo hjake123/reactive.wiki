@@ -10,7 +10,7 @@ This mod uses a system very similar to [semantic versioning](https://semver.org/
 
 The major release version might seem high, since I chose not to reserve it for complete rewrites like some projects do. You can imagine an invisible `1.` in front of the given version number if you're used to the first number being a total project rewrite version.
 
-`MINOR` is the minor release version. The minor version is advanced by any change that could impact modpack developers, such as changes to the KubeJS integration system, the command syntax, or other changes that significantly impact gameplay.
+`MINOR` is the minor release version. The minor version is advanced by any change that could impact modpack developers, such as changes to the KubeJS integration system, the config file, the command syntax, or other changes that significantly impact gameplay.
 
 `PATCH` is the patch version. This is advanced by bug fixes and internal changes. This part of the version might not be synchronized between different game version branches of the mod, as some game versions may need to be updated faster then others. This suffix is optional, so if absent assume the `PATCH` version is `.0`.
 
