@@ -1,4 +1,6 @@
-As of `9.16.2`, this mod aims to be compatible with Iris shaders. In particular, the Rending Plinth's gateway block would otherwise be completely invisible due to the method used to render it. The compatibility feature ensures that the gateway renders at all, but sadly there doesn't seem to be any automatic way to register blocks with all shaderpacks to have a specific render type. It therefore falls on you, the user, to tweak whatever shaderpack you're using to achieve the best results.
+As of `9.16.2`, this mod aims to be compatible with Iris shaders. In particular, the Rending Plinth's gateway block would otherwise be completely invisible due to the method used to render it. Sadly, there doesn't seem to be any automatic way to register blocks with all shaderpacks to have a specific render type. It therefore falls on you, the user, to tweak whatever shaderpack you're using to achieve the best results.
+
+Alteratively, you can disable this compatibility feature in the client-side config file.
 
 ## Known Incompatible Shader List
 - BSL (tested v8.4.01.2)
