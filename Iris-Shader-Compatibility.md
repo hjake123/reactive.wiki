@@ -2,10 +2,57 @@ As of `9.16.2`, this mod aims to be compatible with Iris shaders. In particular,
 
 Alteratively, you can disable this compatibility feature in the client-side config file.
 
-## Known Incompatible Shader List
-- BSL (tested v8.4.01.2)
+# Known Shader Compatibility List
 
-If you find more incompatible shaders, please let me know so I can amend this list.
+Below are which shaders perform well after tweaked for the 1.21 version (using Iris) or the 1.20 version (using Oculus). Though these mods are based on the same root, they actually behave somewhat differently here, so a shaderpack that is highly compatible with Reactive on one might not be on another.
+
+Also, there are some shaderpacks that do not alter the graphics of the end portal beyond the Iris default -- those are listed as 'No Tweak Possible'. This means that they will work fine with Reactive, but the graphics of the Rending Plinth can't be improved by following this guide.
+
+## Iris (1.21.1)
+
+### Known Working:
+| Shader | Version Tested |
+|---|---| 
+| Complimentary | r5.4 | 
+| Photon | 1.1 | 
+| Rethinking Voxels | r0.1-beta6a | 
+| Super Duper Vanilla | 1.3.5 | 
+
+### No Tweak Possible:
+| Shader | Version Tested |
+|---|---| 
+| SEUS Renewed | 1.0.1 | 
+| Sildur's Enhanced Default | 1.171 Fancy |
+| VanillaAA | 1.3 | 
+| Vanilla Plus | 3.2 | 
+
+### Known Not Working:
+| Shader | Version Tested | Issue |
+|---|---|---|
+| BSL | v8.4.01.2 | End Portal material won't apply to Gateway |
+
+## Oculus (1.20.1)
+
+### Known Working:
+| Shader | Version Tested |
+|---|---|
+| BSL | v8.4.01.2 |
+| Super Duper Vanilla | 1.3.5 |
+
+### No Tweak Possible:
+| Shader | Version Tested |
+|---|---| 
+| Vanilla Plus | 3.2 | 
+
+### Known Not Working:
+| Shader | Version Tested | Issue |
+|---|---|---|
+| Complimentary | r5.4 | Gateway is invisible |
+| Rethinking Voxels | r0.1-beta6a | Gateway is invisible |
+| Photon | 1.1 | Gateway is invisible |
+| SEUS Renewed | 1.0.1 | Gateway is invisible |
+| Sildur's Enhanced Default | 1.171 Fancy | Gateway is invisible |
+| VanillaAA | 1.3 | Gateway is invisible |
 
 # Instructions
 ### 1. Unzip the shaderpack
