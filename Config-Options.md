@@ -180,6 +180,7 @@ There are three config files; two in the config folder, and one in each world's 
 
         #Whether gateways should change their renderer to attempt to be compatible with Iris/Oculus if it is detected. Disable if rendering of gateways looks bad or you want them to be invisible with shaders on.
 	irisCompat = true
-(Since 9.16.2, the mod tries to work better with some Iris shaders, specifically allowing the Rending Plinth's gateway block to be visible using them. See https://github.com/hjake123/reactive/wiki/Iris-Shader-Compatibility. Your mileage might vary!)       
-
+(Since 9.16.2, the mod tries to work better with some Iris shaders, specifically allowing the Rending Plinth's gateway block to be visible using them.)       
 ```
+
+If you're interested in using the experimental Iris shader compatibility feature, I'd recommend checking the guide at [[Iris Shader Compatibility]]. Your mileage may vary!
