@@ -2,7 +2,7 @@ Glad to have you! This guide will go over all of the features you can use to exp
 
 # Config Options
 There are three config files; two in the config folder, and one in each world's serverconfigs. For reference, these are the options each contain:
-### COMMON CONFIG
+## Common Config
 ```
 #Options:
 [config]
@@ -126,7 +126,7 @@ There are three config files; two in the config folder, and one in each world's 
 			warpStaffAffectsPlayers = false
 
 ```
-### SERVER CONFIG
+## Server Config
 ```
 #World Specific Value Options:
 [wsv]
@@ -161,7 +161,7 @@ There are three config files; two in the config folder, and one in each world's 
 (Enter a list of reaction aliases (in quotes) here to prevent them from being added to the world when reactions are loaded. This happens each world load, or if you run /reactive reaction reload)
 
 ```
-### CLIENT CONFIG
+## Client Config
 ```
 #Client Side Options:
 [config]
@@ -187,17 +187,6 @@ There are three config files; two in the config folder, and one in each world's 
 ```
 
 If you're interested in using the experimental Iris shader compatibility feature, I'd recommend checking the guide at [[Iris Shader Compatibility]]. Your mileage may vary!
-
-### TAGS
-The ```reactive:acid_immune``` block tag decides which blocks are immune to being dissolved by [blocks of acid](https://github.com/hjake123/reactive/wiki/Acid-Bucket).
-
-The ```reactive:can_be_generated``` block tag decides which blocks are created spontaneously by [[Unformed Matter]]. The reaction to create this is hard to start, but can be made maintained with renewable resources.
-
-The ```reactive:do_not_displace``` block tag is a deny list for blocks that don't behave when [displaced](https://github.com/hjake123/reactive/wiki/Displacement). This includes multi-part blocks like doors and piston heads, since displacement can cut them in half. Blocks above the configured hardness are already immune.
-
-The ```reactive:do_not_make_fall``` block tag is a deny list for blocks that do not fall when adjacent to a Motion Salt Block. Blocks above the configured hardness are already immune.
-
-The ```reactive:displacement_conductive``` block tag defines which blocks are allowed to act as a bridge between Framed Motion Salt Blocks during displacement. These blocks are immune to displacement as a side effect.
 
 # Adding Power Sources
 Any item can be added as a power source by adding it to one of these following tags:
@@ -266,7 +255,7 @@ Products are the output items for these recipes. They are specified in standard 
 ``` 
 Note that you can add a count or components to this output.
 
-### DISSOLVE RECIPES
+## Dissolve Recipes
 ```json
 {
   "type": "reactive:dissolve",
@@ -284,7 +273,7 @@ These recipes do not require that an item is a power source; they simply happen 
 "needs_electricity" causes the recipe to require that electrical charge is present in the Crucible for the recipe to work. If it is omitted, false will be assumed by default.
 
 Note that if "needs_electricity" is true and an item is a power source, non-electrified Crucibles will **still break down the item**! It would simply not return any byproduct.
-### TRANSMUTE RECIPES
+## Transmutation Recipes
 ```json
 {
   "type": "reactive:transmutation",
@@ -308,7 +297,7 @@ These recipes are like Dissolve recipes, but they have a Power requirement.
 
 "needs_electricity", as above, makes the recipe require that the Crucible is electrified.
 
-### PRECIPITATION RECIPES
+## Precipitation Recipes
 Though the mod doesn't describe them in JEI, there are also Precipitation Recipes, which cause items to be generated without a catalyst item. Their format is:
 ```json
 {
@@ -330,6 +319,17 @@ Though the mod doesn't describe them in JEI, there are also Precipitation Recipe
 "needs_electricity" is as above.
 
 All recipes support item stack definitions with "count" greater than 1.
+
+# Block Tags
+The ```reactive:acid_immune``` block tag decides which blocks are immune to being dissolved by [blocks of acid](https://github.com/hjake123/reactive/wiki/Acid-Bucket).
+
+The ```reactive:can_be_generated``` block tag decides which blocks are created spontaneously by [[Unformed Matter]]. The reaction to create this is hard to start, but can be made maintained with renewable resources.
+
+The ```reactive:do_not_displace``` block tag is a deny list for blocks that don't behave when [displaced](https://github.com/hjake123/reactive/wiki/Displacement). This includes multi-part blocks like doors and piston heads, since displacement can cut them in half. Blocks above the configured hardness are already immune.
+
+The ```reactive:do_not_make_fall``` block tag is a deny list for blocks that do not fall when adjacent to a Motion Salt Block. Blocks above the configured hardness are already immune.
+
+The ```reactive:displacement_conductive``` block tag defines which blocks are allowed to act as a bridge between Framed Motion Salt Blocks during displacement. These blocks are immune to displacement as a side effect.
 
 # KubeJS Integration
 This mod has integration with KubeJS as of version `9`, allowing you to add new kinds of Power and new Reactions through KubeJS scripting.
