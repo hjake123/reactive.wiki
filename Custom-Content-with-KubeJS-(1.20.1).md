@@ -4,13 +4,13 @@ This guide describes how to use KubeJS to add various mod content in the `1.20.1
 KubeJS scripts made on a specific Integration Version should be compatible with those on the same major version. Changes to the minor component are backwards-compatible changes.
 Changes to this number are marked in the changelog for a given version if they happen (which should be rare!)
 
-| Reactive Version Introduced | KubeJS Integration Version |
-|-----------------------------|----------------------------|
-| 9a                          | 1.0                        |
-| 9d                          | 2.0                        |
-| 9k                          | 2.1                        |
-| 9.13                        | 2.2                        |
-| 9.16                        | 2.3                        |
+| Reactive Version Introduced | KubeJS Integration Version | Documentation |
+|-----------------------------|----------------------------|---------------|
+| 9a                          | 1.0                        | |
+| 9d                          | 2.0                        | |
+| 9k                          | 2.1                        | |
+| 9.13                        | 2.2                        | |
+| 9.16                        | 2.3                        | Current page |
 
 
 # Adding Powers
