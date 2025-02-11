@@ -1,4 +1,4 @@
-In KubeJS Integration Version 3.0 (Reactive Version `not released yet`), Reactions no longer require registration at startup, and their advancements have a different format. This guide will show these differences and how to adapt to them.
+In KubeJS Integration Version 3.0 (Reactive Version `9.17.0`), Reactions no longer require registration at startup, and their advancements have a different format. This guide will show these differences and how to adapt to them.
 
 ## No more `ReactionMan.CRITERIA_BUILDER`
 `ReactionMan.CRITERIA_BUILDER` has been completely removed, so scripts using it will break. You can safely remove these lines from your `StartupEvents.init` handler:
