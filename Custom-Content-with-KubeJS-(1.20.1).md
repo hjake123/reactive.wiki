@@ -1,3 +1,5 @@
+This guide describes how to use KubeJS to add various mod content in the `1.20.1` branch. There are certain differences between the `1.21.1` and `1.20.1` branches of the mod that are unavoidable due to internal structure changes. To see a version of this guide that is tailored for `1.21.1`, see [[Custom Content with KubeJS]].
+
 # KubeJS Integration Versions
 KubeJS scripts made on a specific Integration Version should be compatible with those on the same major version. Changes to the minor component are backwards-compatible changes.
 Changes to this number are marked in the changelog for a given version if they happen (which should be rare!)
