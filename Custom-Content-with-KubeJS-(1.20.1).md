@@ -4,14 +4,14 @@ This guide describes how to use KubeJS to add various mod content in the `1.20.1
 KubeJS scripts made on a specific Integration Version should be compatible with those on the same major version. Changes to the minor component are backwards-compatible changes.
 Changes to this number are marked in the changelog for a given version if they happen (which should be rare!)
 
-| Reactive Version Introduced | KubeJS Integration Version | Documentation |
-|-----------------------------|----------------------------|---------------|
-| 9a                          | 1.0                        | |
-| 9d                          | 2.0                        | |
-| 9k                          | 2.1                        | |
-| 9.13                        | 2.2                        | |
-| 9.16                        | 2.3                        | Current page |
-
+| Reactive Version Introduced | KubeJS Integration Version |
+|-----------------------------|----------------------------|
+| 9a                          | 1.0                        |
+| 9d                          | 2.0                        |
+| 9k                          | 2.1                        |
+| 9.13                        | 2.2                        |
+| 9.16                        | 2.3                        |
+| 9.17                        | 3.0                        |
 
 # Adding Powers
 Custom Powers are added to `reactive:power_registry` at startup using `StartupEvents.registry`, like so:
@@ -56,7 +56,7 @@ You can feel free to add any item properties freely (as long as you don't overri
 # Adding Special Cases
 Some of the effects in the mod are represented as 'Special Cases' that occur when you do certain actions involving the Crucible. You can implement two kinds of these in KubeJS by handling different events in your server script file.
 
-## EMPTYING EVENTS
+## Emptying Events
 When you empty the Crucible, sometimes an effect occurs depending on the Powers inside the Crucible. This also fires the `ReactiveEvents.emptyCrucible` event, so you can add new effects!
 ```js
 ReactiveEvents.emptyCrucible(event => {
@@ -79,7 +79,7 @@ Here's a summary of the methods available through the event handler:
 - `getCrucible()` returns the CrucibleBlockEntity itself. If you want to use this, you should check the source code
 
 As an aside, the `WorldSpecificValue` class generates a random value between two numbers that is the same every time it is called in the same world, and different in other worlds. Here, it randomizes the threshold beyond which the effect changes.
-## DISSOLVE EVENT
+## Dissolve Events
 When an item is dissolved in the Crucible, it fires a `ReactiveEvents.dissolveItem` event in KubeJS. You can handle it like this:
 ```js
 ReactiveEvents.dissolveItem(event => {
@@ -95,7 +95,11 @@ The event object all the same methods as the previous one, and these two as well
 # Adding Reactions
 To add a reaction, you will need to set up a few different event handlers and an advancement file.
 
-## REACTION CRITERION TRIGGER
+<details>
+
+<summary> Prior to KIV 3.0 </summary>
+
+## Reaction Criteria Triggers
 First, you'll need to, in startup, set up a criteria trigger for the reaction. All reactions cause advancement criteria to complete when running, so this is mandatory.
 ```js
 StartupEvents.init(event => {
@@ -105,8 +109,10 @@ StartupEvents.init(event => {
 
 This automatically creates advancement criteria `reactive:reaction/(alias)_criterion` and `reactive:reaction/(alias)_perfect_criterion`. 
 
-## REACTION REGISTRATION
-Once you've registered the alias of the reaction with the Criteria Builder, you're ready to add the Reaction itself. Reactions are made in the server scripts file, and use the `ReactiveEvents` event group. Take the following example:
+</details>
+
+## Reaction Registration
+Reactions are made in the server scripts file, and use the `ReactiveEvents` event group. Take the following example:
 ```js
 ReactiveEvents.constructReactions(event => {
     event.builder("example_reaction", Component.literal("Example Reaction"),"reactive:light", "kubejs:custom_power").needsGoldSymbol().setCost(2).build()
@@ -124,7 +130,7 @@ This reaction is relatively simple, but the builder has a few more methods you c
 - `.setCost(int)` adds a per-reaction-tick cost to the reaction. One tick occurs every half second or so (config dependant).
 - `.setYield(ResourceLocation, int)` adds a yield to the reaction; each tick, the specified amount of the specified Power is added. Use this to make Synthesis or Conversion reactions.
 
-## REACTION EFFECTS
+## Reaction Effects
 To make the reaction do anything, you'll need to handle another event. `ReactiveEvents.runReaction` is a KubeJS event that will fire every time that a custom reaction performs its server tick, which should happen a few times a second. Since the same event is fired for all custom reactions, you'll need to check for the alias before you implement it:
 ```js
 ReactiveEvents.runReaction(event => {
@@ -142,7 +148,7 @@ The event includes these methods:
 - `hasPower(ResourceLocation)` checks if the given Power is in the Crucible at all (there is more than 0 of it)
 - `getPowerLevel(ResourceLocation)` provides an integer from 0 to 1600, which is how much of the given Power is inside the Crucible
 
-## REACTION RENDERS
+## Reaction Renders
 Reactions can also run on the client side -- in fact, they do this every frame. Custom reactions use this time to send out another KubeJS event, which you can handle to add visual effects to your reaction. These handlers must be in a client-side script.
 ```js 
 ReactiveEvents.renderReaction(event => {
@@ -152,9 +158,9 @@ ReactiveEvents.renderReaction(event => {
 })
 ```
 
-This event has all the same fields as the `runReaction` event does. Also, as you can see, you have access to my `ParticleScribe` class if you want to use it. Check the source code in `reactive.fx.particle`.
+This event has all the same fields as the `runReaction` event does. Also, as you can see, you have access to my `ParticleScribe` class if you want to use it. Check the source code  in `reactive.client.particle`.
 
-## REACTION CHECKS
+## Reaction Checks
 You can also add a custom check to determine if a reaction should occur. Due to limitations, this check must be listened for and handled on **both the client and server**. If you only listen on one side, the reaction will not render when it should, or will render without taking action.
 
 Here's an example of a custom check:
@@ -173,12 +179,41 @@ Note that this check occurs after the system checks for the reaction's power bal
 
 This event has all the same fields as the `runReaction` event does.
 
-## REACTION ADVANCEMENTS
+## Reaction Advancements
 As it stands, your reaction will appear as "Unknown Reaction" when measured by Litmus Paper. That is because Litmus Paper checks if the player has achieved a specific advancement for each reaction before presenting its name. Since yours doesn't yet have an associated advancement, it will never appear. Let's fix that!
 
 The advancement should be located within `data/reactive/advancement/reactions`, and its name must match the reaction alias. For example, the prior reaction will look for the advancement `reactive:reactions/example_reaction`.
 
 The advancement can be in any valid format, but something like this is sufficient:
+
+<details open>
+
+<summary> KIV 3.0+ </summary>
+
+```json
+{
+  "criteria": {
+    "criterion": {
+      "conditions": {
+        "reaction_alias": "example_reaction"
+      },
+      "trigger": "reactive:reaction"
+    }
+  },
+  "requirements": [
+    [
+      "criterion"
+    ]
+  ]
+}
+```
+Here, the alias is again `example_reaction`. Make sure that this matches the alias used when you registered the reaction!
+
+</details>
+<details>
+
+<summary> KIV 2.x </summary>
+
 ```json
 {
   "criteria": {
@@ -195,8 +230,37 @@ The advancement can be in any valid format, but something like this is sufficien
 ```
 Here, the alias is again `example_reaction`. Make sure that the proper auto-generated reaction criterion is being used, or the advancement will not unlock when you observe the reaction.
 
+</details>
+
 ### Reaction Perfection Advancement
 If you want to add a Journal of Alchemy entry for your reaction, we'll need another advancement, this one for "perfectly" performing the reaction -- that is, performing the reaction without any extra Powers. This prevents players from learning the formula of reactions they didn't really discover. It follows a format like this:
+<details open>
+
+<summary> KIV 3.0+ </summary>
+
+
+```json
+{
+  "criteria": {
+    "criterion": {
+      "conditions": {
+        "reaction_alias": "example_reaction"
+      },
+      "trigger": "reactive:perfect_reaction"
+    }
+  },
+  "requirements": [
+    [
+      "criterion"
+    ]
+  ]
+}
+```
+
+</details>
+<details>
+
+<summary> KIV 2.x </summary>
 ```json
 {
   "criteria": {
@@ -212,4 +276,30 @@ If you want to add a Journal of Alchemy entry for your reaction, we'll need anot
   "sends_telemetry_event": true
 }
 ```
-The only difference from the normal advancement is the criterion checked. This advancement must have a name of the form `(reaction alias)+perfect`, and needs to be located in the same directory as the normal reaction advancement.
+
+</details>
+The only difference from the normal advancement is the criterion checked. This advancement must have a name of the form `(reaction alias)_perfect`, and needs to be located in the same directory as the normal reaction advancement.
+
+</details>
+
+## Reaction Patchouli Entries
+You can add entries to the Journal of Alchemy by placing page JSON files in the proper resource pack path, `assets/reactive/patchouli_books/journal/entries`. All built-in reactions use an entry similar to this one:
+```json
+{
+  "name": "Luminous Ring",
+  "icon": "minecraft:paper",
+  "category": "reactive:reactions",
+  "advancement": "reactive:reactions/sunlight",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(bold)Visual:$(br)$()A ring of light appears with a 12 block radius around the Crucible.$(p)$(bold)Effect:$(br)$()Undead within the ring catch on fire as if burning in daylight."
+    },
+    {
+      "type": "reactive:reaction",
+      "reaction": "sunlight"
+    }
+  ]
+}
+```
+The important bits here are the `advancement` field, which prevents this entry from unlocking if the player hasn't ever seen the reaction, and the `reactive:reaction` page template, which shows the formula if the player has the "perfect" advancement for the reaction.
