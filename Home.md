@@ -6,6 +6,8 @@ If you have a specific question, check the [[FAQ]] first.
 
 If you're interested in configuring or customizing the mod's behavior, see the [[Pack Dev Guide]].
 
+For information about KubeJS integration, see [[Custom Content with KubeJS]].
+
 ## How up-to-date is this?
 The wiki is up-to-date for these [versions](Versioning):
 | `1.19.2-7e` | `1.20.1-9.16.2` | `1.21.1-9.16.2` |
