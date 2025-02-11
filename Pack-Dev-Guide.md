@@ -247,11 +247,21 @@ Note that you don't need to use the '#' character when specifying a tag.
 
 ### Specifying Products
 Products are the output items for these recipes. They are specified in standard item stack notation, like so:
+
+```Game version 1.21.1+ only```
 ```
 "product": {
     "id": "namespace:output_item"
 }
 ``` 
+
+```Game version 1.20.1 only```
+```
+"product": {
+    "item": "namespace:output_item"
+}
+``` 
+
 Note that you can add a count or components to this output.
 
 ## Dissolve Recipes
