@@ -5,7 +5,7 @@ KubeJS scripts made on a specific Integration Version should be compatible with 
 Changes to this number are marked in the changelog for a given version if they happen (which should be rare!)
 
 | Reactive Version Introduced | KubeJS Integration Version | Documentation |
-|-----------------------------|----------------------------|--------------------------------|
+|-----------------------------|----------------------------|---------------|
 | 9a                          | 1.0                        | |
 | 9d                          | 2.0                        | |
 | 9k                          | 2.1                        | |
