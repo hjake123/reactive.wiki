@@ -170,9 +170,9 @@ There are three config files; two in the config folder, and one in each world's 
 (This shows the players every item that is a power source. It doesn't match my original design philosophy, but if your pack adds unintuitive Power sources,
 	this will make things a lot easier. Also, players could circumvent the secrecy using JEI tag searches anyway so it was time for this feature to exist.)
 	
-	#Whether to render all Powers using vanilla Water's icon. Use if Rubidium or other rendering mods make the custom water textures break.
+	#Whether to render all Powers using vanilla Water's icon. Use if a rendering mod makes the custom water textures break or not animate.
 	doNotChangeWaterTexture = false
-(This is a Rubidium compat feature, since with Rubidium installed Crucible water will not render correctly.)
+(This is a Sodium compat feature. If you're using Sodium's Animate Only Visible Textures setting, rendering of custom water textures will break, so you can either turn that off or use this setting.)
 
 	#Whether to allow Litmus Paper to use multicolored text. Disable if the colored text is hard to read.
 	colorizeLitmusOutput = true
