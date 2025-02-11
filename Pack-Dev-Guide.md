@@ -165,7 +165,7 @@ There are three config files; two in the config folder, and one in each world's 
 ```
 #Client Side Options:
 [config]
-	#Whether to show the sources of each Power in JEI. Use this if your pack adds a lot of unintuitive Power sources, or you become frustrated.
+	#Whether to show the sources of each Power in JEI. Disable this for a greater challenge.
 	showPowerSources = true
 (This shows the players every item that is a power source. Originally, I did not intend this to be the way the mod was played, but I've been convinced that it's better to tell players things like this. If you want a challenge, turn this off!)
 	
