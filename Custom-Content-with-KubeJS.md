@@ -212,7 +212,7 @@ If you want to add a Journal of Alchemy entry for your reaction, we'll need anot
 ```
 The only difference from the normal advancement is the criterion checked. This advancement must have a name of the form `(reaction alias)+perfect`, and needs to be located in the same directory as the normal reaction advancement.
 
-## REACTION PATCHOULI ENTRY
+## Reaction Patchouli Entries
 You can add entries to the Journal of Alchemy by placing page JSON files in the proper resource pack path, `assets/reactive/patchouli_books/journal/entries`. All built-in reactions use an entry similar to this one:
 ```json
 {
