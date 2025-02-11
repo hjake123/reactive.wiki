@@ -166,9 +166,8 @@ There are three config files; two in the config folder, and one in each world's 
 #Client Side Options:
 [config]
 	#Whether to show the sources of each Power in JEI. Use this if your pack adds a lot of unintuitive Power sources, or you become frustrated.
-	showPowerSources = false
-(This shows the players every item that is a power source. It doesn't match my original design philosophy, but if your pack adds unintuitive Power sources,
-	this will make things a lot easier. Also, players could circumvent the secrecy using JEI tag searches anyway so it was time for this feature to exist.)
+	showPowerSources = true
+(This shows the players every item that is a power source. Originally, I did not intend this to be the way the mod was played, but I've been convinced that it's better to tell players things like this. If you want a challenge, turn this off!)
 	
 	#Whether to render all Powers using vanilla Water's icon. Use if a rendering mod makes the custom water textures break or not animate.
 	doNotChangeWaterTexture = false
