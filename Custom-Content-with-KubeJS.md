@@ -4,13 +4,14 @@ This guide describes how to use KubeJS to add various mod content in the `1.21.1
 KubeJS scripts made on a specific Integration Version should be compatible with those on the same major version. Changes to the minor component are backwards-compatible changes.
 Changes to this number are marked in the changelog for a given version if they happen (which should be rare!)
 
-| Reactive Version Introduced | KubeJS Integration Version | Documentation |
-|-----------------------------|----------------------------|---------------|
-| 9a                          | 1.0                        | |
-| 9d                          | 2.0                        | |
-| 9k                          | 2.1                        | |
-| 9.13                        | 2.2                        | |
-| 9.16                        | 2.3                        | Current page |
+| Reactive Version Introduced | KubeJS Integration Version |
+|-----------------------------|----------------------------|
+| 9a                          | 1.0                        |
+| 9d                          | 2.0                        |
+| 9k                          | 2.1                        |
+| 9.13                        | 2.2                        |
+| 9.16                        | 2.3                        |
+| 9.17                        | 3.0                        |
 
 # Adding Powers
 Custom Powers are added to `reactive:powers` at startup using `StartupEvents.registry`, like so:
@@ -94,6 +95,10 @@ The event object all the same methods as the previous one, and these two as well
 # Adding Reactions
 To add a reaction, you will need to set up a few different event handlers and an advancement file.
 
+<details>
+
+<summary> Prior to KIV 3.0 </summary>
+
 ## Reaction Criteria Triggers
 First, you'll need to, in startup, set up a criteria trigger for the reaction. All reactions cause advancement criteria to complete when running, so this is mandatory.
 ```js
@@ -104,8 +109,10 @@ StartupEvents.init(event => {
 
 This automatically creates advancement criteria `reactive:reaction/(alias)_criterion` and `reactive:reaction/(alias)_perfect_criterion`. 
 
+</details>
+
 ## Reaction Registration
-Once you've registered the alias of the reaction with the Criteria Builder, you're ready to add the Reaction itself. Reactions are made in the server scripts file, and use the `ReactiveEvents` event group. Take the following example:
+Reactions are made in the server scripts file, and use the `ReactiveEvents` event group. Take the following example:
 ```js
 ReactiveEvents.constructReactions(event => {
     event.builder("example_reaction", Component.literal("Example Reaction"),"reactive:light", "kubejs:custom_power").needsGoldSymbol().setCost(2).build()
@@ -178,6 +185,35 @@ As it stands, your reaction will appear as "Unknown Reaction" when measured by L
 The advancement should be located within `data/reactive/advancement/reactions`, and its name must match the reaction alias. For example, the prior reaction will look for the advancement `reactive:reactions/example_reaction`.
 
 The advancement can be in any valid format, but something like this is sufficient:
+
+<details open>
+
+<summary> KIV 3.0+ </summary>
+
+```json
+{
+  "criteria": {
+    "criterion": {
+      "conditions": {
+        "reaction_alias": "example_reaction"
+      },
+      "trigger": "reactive:reaction"
+    }
+  },
+  "requirements": [
+    [
+      "criterion"
+    ]
+  ]
+}
+```
+Here, the alias is again `example_reaction`. Make sure that this matches the alias used when you registered the reaction!
+
+</details>
+<details>
+
+<summary> KIV 2.x </summary>
+
 ```json
 {
   "criteria": {
@@ -194,8 +230,37 @@ The advancement can be in any valid format, but something like this is sufficien
 ```
 Here, the alias is again `example_reaction`. Make sure that the proper auto-generated reaction criterion is being used, or the advancement will not unlock when you observe the reaction.
 
+</details>
+
 ### Reaction Perfection Advancement
 If you want to add a Journal of Alchemy entry for your reaction, we'll need another advancement, this one for "perfectly" performing the reaction -- that is, performing the reaction without any extra Powers. This prevents players from learning the formula of reactions they didn't really discover. It follows a format like this:
+<details open>
+
+<summary> KIV 3.0+ </summary>
+
+
+```json
+{
+  "criteria": {
+    "criterion": {
+      "conditions": {
+        "reaction_alias": "example_reaction"
+      },
+      "trigger": "reactive:perfect_reaction"
+    }
+  },
+  "requirements": [
+    [
+      "criterion"
+    ]
+  ]
+}
+```
+
+</details>
+<details>
+
+<summary> KIV 2.x </summary>
 ```json
 {
   "criteria": {
@@ -211,7 +276,11 @@ If you want to add a Journal of Alchemy entry for your reaction, we'll need anot
   "sends_telemetry_event": true
 }
 ```
-The only difference from the normal advancement is the criterion checked. This advancement must have a name of the form `(reaction alias)+perfect`, and needs to be located in the same directory as the normal reaction advancement.
+
+</details>
+The only difference from the normal advancement is the criterion checked. This advancement must have a name of the form `(reaction alias)_perfect`, and needs to be located in the same directory as the normal reaction advancement.
+
+</details>
 
 ## Reaction Patchouli Entries
 You can add entries to the Journal of Alchemy by placing page JSON files in the proper resource pack path, `assets/reactive/patchouli_books/journal/entries`. All built-in reactions use an entry similar to this one:
