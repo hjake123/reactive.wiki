@@ -283,7 +283,7 @@ The only difference from the normal advancement is the criterion checked. This a
 </details>
 
 ## Reaction Patchouli Entries
-You can add entries to the Journal of Alchemy by placing page JSON files in the proper resource pack path, `assets/reactive/patchouli_books/journal/entries`. All built-in reactions use an entry similar to this one:
+You can add entries to the Journal of Alchemy by placing page JSON files in the proper resource pack path, `assets/reactive/patchouli_books/journal/en_us/entries`. All built-in reactions use an entry similar to this one:
 ```json
 {
   "name": "Luminous Ring",
