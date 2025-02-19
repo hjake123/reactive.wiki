@@ -5,7 +5,7 @@ Json Things adds the concept of "thingpacks", which are located in the `/thingpa
 ## Placing the file
 First, you'll need to make a thingpack. These have a similar folder structure to resource packs and datapacks -- and they DO require a `pack.mcmeta` file.
 
-Once this is made, create a JSON file at `(your thingpack's name)/things/(any namespace)/reactive/power/(power id).json`. `(any namespace)` can be the same as (your thingpack's name), but doesn't have to be. The resulting power will be located at `(any namespace):(power id)`.
+Once this is made, create a JSON file at `(your thingpack's name)/things/(any namespace)/reactive/power/(power id).json`. `(any namespace)` can be the same as `(your thingpack's name)`, but doesn't have to be. The resulting power will be located at `(any namespace):(power id)`.
 
 For example, this path would create a Power called `testpack:lemonade`:
 
