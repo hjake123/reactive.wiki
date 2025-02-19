@@ -340,6 +340,9 @@ The ```reactive:do_not_make_fall``` block tag is a deny list for blocks that do 
 
 The ```reactive:displacement_conductive``` block tag defines which blocks are allowed to act as a bridge between Framed Motion Salt Blocks during displacement. These blocks are immune to displacement as a side effect.
 
+# Json Things Integration
+This mod has integration with Json Things as of version `9.18`, allowing you to add new kinds of Power and new Power Bottles through [thingpacks](https://github.com/gigaherz/JsonThings/blob/master/documentation/Introduction.md). See [[Custom Powers with Json Things]]. 
+
 # KubeJS Integration
 This mod has integration with KubeJS as of version `9`, allowing you to add new kinds of Power and new Reactions through KubeJS scripting.
 
