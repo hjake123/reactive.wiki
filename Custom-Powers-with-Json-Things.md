@@ -41,7 +41,9 @@ All fields are optional, and will have some default value if left out.
 
 - `bottle` is this power's bottle item. This item will be created if you click the Crucible with a Quartz Bottle while the power is inside. By default, there is no bottle item.
 
-Powers added this way can be used as parameters in recipes and even as reagents for KubeJS custom reactions.
+- `invisible` causes a power to not appear at all inside the Crucible. The tint of the water will not change at all, no matter what color is set. If omitted, powers are not invisible.
+
+Powers added this way may be used as parameters in recipes, may be added and removed using the `/reactive` [[Command]], and may even be used as reagents for KubeJS custom reactions.
 
 # Custom Power Bottles
 Due to a programming quirk, power bottles can't be used to place Power into the Crucible without being specially registered. Thankfully, you can use thingpacks to register items of various types, and Reactive adds a type for power bottles.
