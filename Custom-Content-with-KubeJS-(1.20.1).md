@@ -12,6 +12,7 @@ Changes to this number are marked in the changelog for a given version if they h
 | 9.13                        | 2.2                        |
 | 9.16                        | 2.3                        |
 | 9.17                        | 3.0                        |
+| 9.18                        | 3.1                        |
 
 # Adding Powers
 Custom Powers are added to `reactive:power_registry` at startup using `StartupEvents.registry`, like so:
@@ -161,7 +162,7 @@ ReactiveEvents.renderReaction(event => {
 This event has all the same fields as the `runReaction` event does. Also, as you can see, you have access to my `ParticleScribe` class if you want to use it. Check the source code  in `reactive.client.particle`.
 
 ## Reaction Checks
-You can also add a custom check to determine if a reaction should occur. Due to limitations, this check must be listened for and handled on **both the client and server**. If you only listen on one side, the reaction will not render when it should, or will render without taking action.
+You can also add a custom check to determine if a reaction should occur. As of `3.1`, this check occurs exclusively on the server side; before `3.1`, it was necessary to duplicate all checks to the client side.
 
 Here's an example of a custom check:
 ```js
@@ -283,7 +284,7 @@ The only difference from the normal advancement is the criterion checked. This a
 </details>
 
 ## Reaction Patchouli Entries
-You can add entries to the Journal of Alchemy by placing page JSON files in the proper resource pack path, `assets/reactive/patchouli_books/journal/entries`. All built-in reactions use an entry similar to this one:
+You can add entries to the Journal of Alchemy by placing page JSON files in the proper resource pack path, `assets/reactive/patchouli_books/journal/en_us/entries`. All built-in reactions use an entry similar to this one:
 ```json
 {
   "name": "Luminous Ring",
