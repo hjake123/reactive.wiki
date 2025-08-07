@@ -3,18 +3,18 @@
 The `/reactive` command allows server operators to directly interact with a few different part of the mod. The command is present by default, but can be disabled using a server config setting; this setting takes effect when the server launches.
 
 # Adding or removing power from a Crucible
-`/reactive power add X Y Z POWER AMOUNT` 
+`/reactive power add X Y Z <power> <amount>` 
 
-Adds the specified `AMOUNT` (an integer from 1 to 1600) of the specified `POWER` to the [[Crucible]] at location `X Y Z`.
+Adds the specified `amount` (an integer from 1 to 1600) of the specified `power` to the [[Crucible]] at location `X Y Z`.
 
 POWER is either the name of one of the built-in [[Powers]], or, if you are using KubeJS, a string of the form `kubejs.<power_name>` to identify a custom Power. In theory, Powers from other namespaces would also be applicable here. The full list of possibilities will appear in tab completion.
 ***
-`/reactive power remove X Y Z POWER AMOUNT`
+`/reactive power remove X Y Z <power> <amount>`
 
 As above, but it removes power. If you enter a number higher then the amount of that power in the Crucible already, it just removes all of that power type.
 
 # Spawning Linked Bottles of Warp
-`/reactive give_warp_bottle X Y Z` 
+`/reactive give_warp_bottle <x> <y> <z>` 
 
 Gives a warp bottle to your current dimension bound to the provided coordinates.
 
@@ -33,7 +33,7 @@ Reloads the world's reactions (for example, to update changes to custom KubeJS r
 # Managing Materials
 ```Version 10+ only```
 
-See [[Materials]]
+See [[Materials]].
 
 `/reactive material give <player> <id> <count>`
 
@@ -49,7 +49,7 @@ Lists every existing material in the world, ordered by internal id, along with t
 
 `/reactive material reload`
 
-Reloads the world's [[Datapack Materials]]. If this would remove one, it becomes a default material named "Removed Datapack Material".
+Reloads the world's [[Datapack Materials]], applying any changes from the world's datapacks. If this would remove one, it becomes a default material named "Removed Datapack Material". Make sure to first `/reload` the datapack itself.
 
 `/reactive material rename <id>`
 
