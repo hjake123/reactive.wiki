@@ -234,3 +234,32 @@ How many items can be consumed by material crafting at once?
 Bases other then Salt cause the power level used to determine Properties to increase according to these proportions. In the base mod, this value is never higher then 2.0, signifying a 2x increase. Using 0 as the value causes the base to behave as cosmetic: this is used by wool in the base mod.
 ### `yield_per_input`
 For each single item consumed, how many are returned? In the example above, putting in one Diamond gives you back 64 of the new Material.
+
+## Altering existing yields
+The data map format allows for existing yields (i.e. mine) to be changed by datapacks also. Here are some examples:
+
+### Changing the yield of Salt Blocks
+```json
+{
+    "values": {
+        "reactive:salt_block": {
+            "replace": true,
+            "value": {
+                "default_model": "salt",
+                "max_input_items": 64,
+                "power_effect_multiplier": 1.0,
+                "yield_per_input": 2
+            }
+        }
+    }
+}
+```
+
+### Removing the wool base material
+```json
+{
+    "remove": [
+        "minecraft:white_wool"
+    ]
+}
+```
