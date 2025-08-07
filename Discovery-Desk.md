@@ -18,6 +18,8 @@ Choose any name you want, then click "Discover" to set the name to that.
 
 <img width="345" height="361" alt="2025-08-07_17 08 27" src="https://github.com/user-attachments/assets/87add65f-238b-48b4-b79d-7bb74239ce54" />
 
+The Discovery Desk will now feature a "Rename" button instead, which you can use to reset the name. Note that only the player who first discovered a Material is allowed to rename it, outside of cheats.
+
 ## List Button
 The lightbulb icon in the corner of the interface opens a list of every discovered Material in the world. You can click on a material in this list to see its Formula (and thus, how to make it).
 
