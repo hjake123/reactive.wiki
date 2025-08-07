@@ -36,5 +36,8 @@ In particular, the Synthesis reactions require that you place a Volt Cell below 
 
 To make use of Reactions in the world, you can craft a [[Reaction Flask]].
 
+## Materials
+[[Materials]] are customizable blocks that are made by placing some base block into a Crucible with a combination of Powers. Once created, Materials can be discovered and named using a [[Discovery Desk]].
+
 ## Objects of Study
 Alongside Reactions, certain special cases have unique handling in the mod. These special cases are the topics of the Objects of Study section of the Journal, and the main gameplay of the mod is discovering them and determining how to make use of them. A full guide is [[here|Object of Study Guide]].
