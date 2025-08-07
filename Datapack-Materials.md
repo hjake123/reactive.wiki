@@ -198,12 +198,12 @@ reactive:creation_salt_block
 minecraft:white_wool
 ```
 
-If you wish to add a new valid base material, see the section below about Base Material Yields.
+If you wish to add a new valid base material, see the section below.
 
 ### `powers`
 A map of power names to integer amounts. The Crucible must have a power balance within 100 points of each specified power, and must actually contain each power (so, a balance of 0 does not count, even if the requirement is less then 50) in order for the result to be this Material.
 
-# Base Material Yields
+# Base Material Yield Datamap
 To add a new kind of Base Material for material crafting, you'll need to add an entry to the `reactive:material_bases` data map. This allows the chosen item to be used for any material crafting, not just making your datapack materials.
 
 To start, create a JSON file (your datapack's name)/data/reactive/data_maps/item/material_bases.json
@@ -263,3 +263,37 @@ The data map format allows for existing yields (i.e. mine) to be changed by data
     ]
 }
 ```
+
+# Material Formula Datamaps
+The material crafting system is fully data-driven, so it can be configured using datamaps.
+
+## Requirements
+The Formula Requirements datamap is located at (your datapack's name)/data/reactive/data_maps/reactive/material_proerties/formula_requirements.json
+
+Here's an example of altering the requirements of one property:
+```json
+"reactive:enchant_power": {
+      "replace": true,
+      "values": {
+          "requirements": [
+                {
+                    "low_bound_maximum": 250,
+                    "low_bound_minimum": 50,
+                    "power": "reactive:soul"
+                },
+                {
+                    "low_bound_maximum": 50,
+                    "low_bound_minimum": 50,
+                    "power": "reactive:mind"
+                }
+            ]
+      }
+}
+```
+
+For the property to be added, all of the requirements have to be met. The `power` can be any valid power, including custom powers defined by KubeJS or Json Things. The low bound minimum and maximum determine the threshold of the specified power that must be met to consider the requirement met: the actual threshold value is a world specific value between the two provided values, so it may vary per world.
+
+An empty requirements section would mean that all materials have this property; in fact, this is used by a few properties like color that all things should have.
+
+## Outcomes
+The outcome of determines the "strength" of the formula. Documentation about changing this is work in progress.
