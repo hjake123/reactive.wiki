@@ -1,6 +1,6 @@
 The Secret Scale unlocks Gravity Manipulation -- specifically, access to the Weightless effect. This effect disables gravity and air friction on the affected creature. This has a side effect of disabling the normal movement controls for players and suspending most animal AI. Holding shift allows the player to move anyway, even in midair.
 
-Combined with Impulsion Stones (Flint + Warp), weightlessness can be a potent tool for travel.
+Combined with the Vortex Stone (or Impulsion Stones in 1.20.1), Weightlessness can be a powerful tool for flight.
 
 ### Weightless Boats
 Shift-right-clicking a boat with a Secret Scale causes it to hover in the air. Boats affected this way are permanently weightless. Any entity deriving from the vanilla Boat class should be capable of being affected by this.
