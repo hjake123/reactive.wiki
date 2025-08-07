@@ -15,3 +15,8 @@ The Gravity Chandelier projects a sphere of weightlessness. Living entities insi
 ```Version 8+ only```
 
 When powered by Redstone, the Gravity Disruptor projects a 32 block long beam of weightlessness.
+
+### Phantom Quilt
+```Version 10+ only```
+
+The Phantom Quilt is a ride-able hovering entity that can fly up and down. To move up, push forward or jump; to move down, push backward (since shift dismounts you from the vehicle).
