@@ -37,7 +37,7 @@ Here's an example material file, showcasing optional fields:
 
 To understand how to make your own, let's break this down by section.
 ## `name` (Optional)
-The name field chooses a default name for the Material. If you define a name here, it will be what appears instead of "Undiscovered Material" when the Material's name is asked for before it is discovered. The material can still be renamed, but the new name may be overwritten if you run `/reactive material reload`. Specifying the name as `""` has the same effect as not including it at all.
+The name field chooses a default name for the Material. If you define a name here, it will appear instead of "Undiscovered Material" when the Material's name is shown before it is discovered. The material can still be renamed, but the new name may be overwritten if you run `/reactive material reload`. Specifying the name as `""` has the same effect as not including it at all.
 
 ## `properties` (Mandatory)
 The `properties` block defines what the material does and how it looks. It is comprised of a map of Property ids to values. Each value must be aligned with the proper type for that Property, or data pack loading will fail.
