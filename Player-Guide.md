@@ -34,7 +34,7 @@ There are two main kinds of recipe added by Reactive, both of which are document
 
 In particular, the Synthesis reactions require that you place a Volt Cell below the Crucible and mix the right pair of Base Powers. Do so, and you will unlock the latter part of the mod's content.
 
-To make use of Reactions in the world, look into [[Reaction Flasks]].
+To make use of Reactions in the world, you can craft a [[Reaction Flask]].
 
 ## Objects of Study
 Alongside Reactions, certain special cases have unique handling in the mod. These special cases are the topics of the Objects of Study section of the Journal, and the main gameplay of the mod is discovering them and determining how to make use of them. A full guide is [[here|Object of Study Guide]].
