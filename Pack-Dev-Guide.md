@@ -341,9 +341,9 @@ All recipes support item stack definitions with "count" greater than 1.
 # Materials
 `Version 10+ only`
 
-The Material system is fully data driven, allowing you to add your own custom Materials that will exist in every world. The base mod uses this functionality to add the example materials visible in JEI and the Journal, but they can be made craft able as well.
+The Material system is fully data driven, allowing you to add your own custom Materials that will exist in every world. The base mod uses this functionality to add the example materials visible in JEI and the Journal, but they can be made craft able as well. You can also change the parameters of the Material crafting mechanic using data maps.
 
-See [[Datapack Materials]] for a full guide to these.
+See [[Datapack Materials]] for a full guide to this.
 
 ## Specifying Material Items
 Material Items can be specified (for example in crafting recipes) using the typical item stack notation, like so:
