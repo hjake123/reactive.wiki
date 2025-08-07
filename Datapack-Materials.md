@@ -3,11 +3,11 @@ New Materials can be added to a world manually using a datapack.
 # Placing the file
 To get started, you'll need a datapack with a valid `pack.mcmeta` file.
 
-Once this is made, create a JSON file at (your datapack's name)/things/(any namespace)/reactive/materials/(material id).json. (any namespace) can be the same as (your datapack's name), but doesn't have to be. The resulting power will be located at (any namespace):(material id).
+Once this is made, create a JSON file at (your datapack's name)/data/(any namespace)/reactive/materials/(material id).json. (any namespace) can be the same as (your datapack's name), but doesn't have to be. The resulting power will be located at (any namespace):(material id).
 
 For example, this path would create a Material called testpack:testpack:
 
-testpack/things/testpack/reactive/power/testpack.json
+testpack/data/testpack/reactive/power/testpack.json
 
 # Material format
 Here's an example material file, showcasing optional fields:
@@ -36,10 +36,10 @@ Here's an example material file, showcasing optional fields:
 ```
 
 To understand how to make your own, let's break this down by section.
-## `name` (optional)
+## `name` (Optional)
 The name field chooses a default name for the Material. If you define a name here, it will be what appears instead of "Undiscovered Material" when the Material's name is asked for before it is discovered. The material can still be renamed, but the new name may be overwritten if you run `/reactive material reload`. Specifying the name as `""` has the same effect as not including it at all.
 
-## `properties` (mandatory)
+## `properties` (Mandatory)
 The `properties` block defines what the material does and how it looks. It is comprised of a map of Property ids to values. Each value must be aligned with the proper type for that Property, or data pack loading will fail.
 
 ### `reactive:color`
@@ -185,3 +185,52 @@ Defined like so:
 ```json
 "reactive:warping": {}
 ```
+
+## `original_formula` (Optional)
+If this section is defined, the material will be able to be crafted using a Crucible by providing the specified powers and base material. The subsections are defined as follows:
+
+### `base_material`
+Defines which item the material needs to be used as the input. By default, the only valid options are these:
+```
+reactive:salt_block
+reactive:adept_salt_block
+reactive:creation_salt_block
+minecraft:white_wool
+```
+
+If you wish to add a new valid base material, see the section below about Base Material Yields.
+
+### `powers`
+A map of power names to integer amounts. The Crucible must have a power balance within 100 points of each specified power, and must actually contain each power (so, a balance of 0 does not count, even if the requirement is less then 50) in order for the result to be this Material.
+
+# Base Material Yields
+To add a new kind of Base Material for material crafting, you'll need to add an entry to the `reactive:material_bases` data map. This allows the chosen item to be used for any material crafting, not just making your datapack materials.
+
+To start, create a JSON file (your datapack's name)/data/reactive/data_maps/item/material_bases.json
+
+Note that this is NOT inside your custom namespace -- the namespace must be `reactive`.
+
+The file should have a structure like this:
+```json
+{
+    "values": {
+        "minecraft:diamond": {
+             "default_model": "circles",
+             "max_input_items": 1,
+             "power_effect_multiplier": 1.5,
+             "yield_per_input": 64
+        }
+        (other values as desired...)
+    }
+}
+```
+
+For each value, the key is the id of the item, and the fields are as follows:
+### `default_model`
+When the Power combination doesn't force a particular model, what model should this item make? In the example, diamonds use the `circles` model by default.
+### `max_input_items`
+How many items can be consumed by material crafting at once?
+### `power_effect_multiplier`
+Bases other then Salt cause the power level used to determine Properties to increase according to these proportions. In the base mod, this value is never higher then 2.0, signifying a 2x increase. Using 0 as the value causes the base to behave as cosmetic: this is used by wool in the base mod.
+### `yield_per_input`
+For each single item consumed, how many are returned? In the example above, putting in one Diamond gives you back 64 of the new Material.
