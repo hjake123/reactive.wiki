@@ -268,6 +268,8 @@ The data map format allows for existing yields (i.e. mine) to be changed by data
 The material crafting system is fully data-driven, so it can be configured using datamaps.
 
 ## Requirements
+The requirements map determines which properties are given to materials based on the powers used to make them.
+
 The Formula Requirements datamap is located at (your datapack's name)/data/reactive/data_maps/reactive/material_proerties/formula_requirements.json
 
 Here's an example of altering the requirements of one property:
@@ -296,4 +298,10 @@ For the property to be added, all of the requirements have to be met. The `power
 An empty requirements section would mean that all materials have this property; in fact, this is used by a few properties like color that all things should have.
 
 ## Outcomes
-The outcome of determines the "strength" of the formula. Documentation about changing this is work in progress.
+The outcome map determines the "strength" of each property. 
+
+The Formula Outcomes datamap is located at (your datapack's name)/data/reactive/data_maps/reactive/material_proerties/formula_outcomes.json
+
+Its structure is not as consistent as the Requirements datamap because different properties need different kinds of values assigned to them. Some properties have no "outcome" at all, because them existing is all the information needed.
+
+Documentation about defining these will go here. If you need this information, please let me know by opening an issue!
