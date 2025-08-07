@@ -315,6 +315,7 @@ These recipes are like Dissolve recipes, but they have a Power requirement.
 "needs_electricity", as above, makes the recipe require that the Crucible is electrified.
 
 ## Precipitation Recipes
+
 Though the mod doesn't describe them in JEI, there are also Precipitation Recipes, which cause items to be generated without a catalyst item. Their format is:
 ```json
 {
@@ -336,6 +337,24 @@ Though the mod doesn't describe them in JEI, there are also Precipitation Recipe
 "needs_electricity" is as above.
 
 All recipes support item stack definitions with "count" greater than 1.
+
+# Materials
+`Version 10+ only`
+
+The Material system is fully data driven, allowing you to add your own custom Materials that will exist in every world. The base mod uses this functionality to add the example materials visible in JEI and the Journal, but they can be made craft able as well.
+
+See [[Datapack Materials]] for a full guide to these.
+
+## Specifying Material Items
+Material Items can be specified (for example in crafting recipes) using the typical item stack notation, like so:
+```json
+{
+    "id": "reactive:material",
+    "components": {
+        "reactive:material_id": "<your material id here>"
+    }
+}
+```
 
 # Block Tags
 The ```reactive:acid_immune``` block tag decides which blocks are immune to being dissolved by [blocks of acid](https://github.com/hjake123/reactive/wiki/Acid-Bucket).
