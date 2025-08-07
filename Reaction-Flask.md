@@ -1,3 +1,4 @@
+```Version 10+ only```
 Reaction Flasks allow the player to deploy Reactions anywhere in the world.
 
 ![reaction_flask](https://github.com/user-attachments/assets/c83c587a-5002-407c-8c6c-00a504a8ab49)
