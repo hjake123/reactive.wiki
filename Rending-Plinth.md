@@ -14,4 +14,6 @@ If you click on the Rending Plinth using a [[Linked Bottle of Warp]], the bottle
 
 Breaking or moving the Rending Plinth in any way causes the Gateway to be destroyed.
 
+`Version 10+ only` Clicking on the Gateway with a Bottle of Warp create a Bottle connected to your current location, to be used for a return connection.
+
 `Before 9.16` The Gateway created was an End Gateway, and as such could not cross dimensional borders.
