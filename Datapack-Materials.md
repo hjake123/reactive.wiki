@@ -5,9 +5,9 @@ To get started, you'll need a datapack with a valid `pack.mcmeta` file.
 
 Once this is made, create a JSON file at (your datapack's name)/data/(any namespace)/reactive/materials/(material id).json. (any namespace) can be the same as (your datapack's name), but doesn't have to be. The resulting power will be located at (any namespace):(material id).
 
-For example, this path would create a Material called testpack:testpack:
+For example, this path would create a Material called testpack:rocks:
 
-testpack/data/testpack/reactive/power/testpack.json
+testpack/data/testpack/reactive/power/rocks.json
 
 # Material format
 Here's an example material file, showcasing optional fields:
