@@ -1,6 +1,10 @@
 Glad to have you! This guide will go over all of the features you can use to expand Reactive Alchemy to fit it more seamlessly into your modpack.
 
 # Config Options
+Configuration uses the standard (Neo)Forge system. 
+
+On `Game version 1.21.1`, the mod has full support for the built-in Config menu, located inside the Mods menu while the game is running.
+
 There are three config files; two in the config folder, and one in each world's serverconfigs. For reference, these are the options each contain:
 ## Common Config
 ```
@@ -159,6 +163,10 @@ There are three config files; two in the config folder, and one in each world's 
     	#A list of reaction aliases to disable. To see the reaction aliases, use /reactive reaction list [Default: []]
 	disabledReactions = []
 (Enter a list of reaction aliases (in quotes) here to prevent them from being added to the world when reactions are loaded. This happens each world load, or if you run /reactive reaction reload)
+
+        #If set to true, will permit the use of the /reactive material remove and reset commands, which permanently erase materials from the world. THIS CANNOT BE REVERSED without a backup, use only if necessary! [Default: false]
+	allowMaterialDeletion = false
+(When this is enabled, the /reactive material remove and /reactive material remove-everything commands work. Since these commands affect existing material blocks in the world, this is disabled by default.)
 
 ```
 ## Client Config
