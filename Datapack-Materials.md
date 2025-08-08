@@ -1,6 +1,8 @@
+The Material system is data-driven, so data packs are able to add new default materials, add new base items for materials, and even customize the formulae that are used when crafting materials.
+
+# Adding Datapack Materials
 New Materials can be added to a world manually using a datapack.
 
-# Placing the file
 To get started, you'll need a datapack with a valid `pack.mcmeta` file.
 
 Once this is made, create a JSON file at (your datapack's name)/data/(any namespace)/reactive/materials/(material id).json. (any namespace) can be the same as (your datapack's name), but doesn't have to be. The resulting power will be located at (any namespace):(material id).
@@ -9,7 +11,7 @@ For example, this path would create a Material called testpack:rocks:
 
 testpack/data/testpack/reactive/power/rocks.json
 
-# Material format
+
 Here's an example material file, showcasing optional fields:
 ```json
 {
@@ -302,6 +304,86 @@ The outcome map determines the "strength" of each property.
 
 The Formula Outcomes datamap is located at (your datapack's name)/data/reactive/data_maps/reactive/material_proerties/formula_outcomes.json
 
-Its structure is not as consistent as the Requirements datamap because different properties need different kinds of values assigned to them. Some properties have no "outcome" at all, because them existing is all the information needed.
+To change the outcome for a particular property, the entry would look like this:
+```json
+{    
+    "reactive:redstone": {
+        "replace": true,
+        "values": [
+            {
+                "type": "reactive:zero_to_max_integer",
+                "value": {
+                    "max_power": 2000,
+                    "max_value": 15,
+                    "min_power": 10,
+                    "power": "reactive:mind"
+                }
+            }
+        ]
+    }
+}
+```
+The array within "values" is a list of Formula Outcomes which apply to the given Property. Depending on the Property, different kinds of Outcome are allowed.
 
-Documentation about defining these will go here. If you need this information, please let me know by opening an issue!
+### `reactive:zero_to_max_integer`
+Defines an integer that varies from 0 to a max value as the level of the defined Power varies between its defined min and max.
+
+Defined as:
+```json
+{
+    "type": "reactive:zero_to_max_integer",
+    "value": {
+        "max_power": (int),
+        "max_value": (int),
+        "min_power": (int),
+        "power": "(power id)"
+    }
+}
+```
+
+Only a single of these can be defined for a given property -- they do not support chaining.
+
+Applicable to `light`, `redstone`, and `flammability`
+
+### `reactive:one_to_value_float`
+
+Defines a floating point multiplier that is applied to a base value of 1.0. The multiplier is first itself multiplied by (power - min_power) / max_power - 
+min_power.
+
+Defined as:
+```json
+{
+    "type": "reactive:one_to_value_float",
+    "value": {
+        "max_power": (int),
+        "min_power": (int),
+        "power": "(power id)",
+        "value": (float)
+    }
+}
+```
+
+If multiple are used in the same list, they will chain together, and are all applied in sequence.
+
+Applicable to: `blast_resistance`, `break_strength`, `enchant_power`, `friction`, `self_defense`
+
+### `reactive:zero_to_max_float`
+
+Like the prior, but it defined a float from 0 a max_value instead. Only used by the base mod for the `enchant_power` property.
+
+Defined as:
+```json
+{
+    "type": "reactive:zero_to_max_float",
+    "value": {
+        "max_power": (int),
+        "max_value": (float),
+        "min_power": (int),
+        "power": "(power id)"
+    }
+}
+```
+
+If multiple are used in the same list, they will chain together, and are all applied in sequence via multiplication. Of course, at the lower end, this would nearly nullify all others as the value approaches 0.
+
+Applicable to: `blast_resistance`, `break_strength`, `enchant_power`, `friction`, `self_defense`
