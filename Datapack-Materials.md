@@ -267,7 +267,7 @@ The data map format allows for existing yields (i.e. mine) to be changed by data
 ```
 
 # Material Formula Datamaps
-The material crafting system is fully data-driven, so it can be configured using datamaps.
+The material crafting system is fully data-driven, so it can be configured using datamaps. However, this is quite an advanced feature, and may be hard to understand and use without overriding the existing design. If you want to do this and find this customization lacking, please contact me at **hyperlynx** on Discord so we can talk about what you're trying to accomplish.
 
 ## Requirements
 The requirements map determines which properties are given to materials based on the powers used to make them.
