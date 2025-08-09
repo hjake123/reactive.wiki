@@ -5,11 +5,11 @@ New Materials can be added to a world manually using a datapack.
 
 To get started, you'll need a datapack with a valid `pack.mcmeta` file.
 
-Once this is made, create a JSON file at (your datapack's name)/data/(any namespace)/reactive/materials/(material id).json. (any namespace) can be the same as (your datapack's name), but doesn't have to be. The resulting power will be located at (any namespace):(material id).
+Once this is made, create a JSON file at `(your datapack's name)/data/(any namespace)/reactive/materials/(material id).json`. `(any namespace)` can be the same as `(your datapack's name)`, but doesn't have to be. The resulting power will be located at `(any namespace):(material id)`.
 
-For example, this path would create a Material called testpack:rocks:
+For example, this path would create a Material called `testpack:rocks`:
 
-testpack/data/testpack/reactive/power/rocks.json
+`testpack/data/testpack/reactive/power/rocks.json`
 
 
 Here's an example material file, showcasing optional fields:
@@ -272,7 +272,7 @@ The material crafting system is fully data-driven, so it can be configured using
 ## Requirements
 The requirements map determines which properties are given to materials based on the powers used to make them.
 
-The Formula Requirements datamap is located at (your datapack's name)/data/reactive/data_maps/reactive/material_proerties/formula_requirements.json
+The Formula Requirements datamap is located at `(your datapack's name)/data/reactive/data_maps/reactive/material_proerties/formula_requirements.json`
 
 Here's an example of altering the requirements of one property:
 ```json
@@ -302,7 +302,7 @@ An empty requirements section would mean that all materials have this property; 
 ## Outcomes
 The outcome map determines the "strength" of each property. 
 
-The Formula Outcomes datamap is located at (your datapack's name)/data/reactive/data_maps/reactive/material_proerties/formula_outcomes.json
+The Formula Outcomes datamap is located at `(your datapack's name)/data/reactive/data_maps/reactive/material_proerties/formula_outcomes.json`
 
 To change the outcome for a particular property, the entry would look like this:
 ```json
