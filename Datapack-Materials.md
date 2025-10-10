@@ -9,7 +9,7 @@ Once this is made, create a JSON file at `(your datapack's name)/data/(any names
 
 For example, this path would create a Material called `testpack:rocks`:
 
-`testpack/data/testpack/reactive/power/rocks.json`
+`testpack/data/testpack/reactive/materials/rocks.json`
 
 
 Here's an example material file, showcasing optional fields:
