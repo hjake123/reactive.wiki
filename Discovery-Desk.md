@@ -1,3 +1,5 @@
+```Version 10 only```
+
 The Discovery Desk is used to give names to [[Materials]], and to view their Formula.
 
 <img width="360" height="325" alt="2025-08-07_17 04 43" src="https://github.com/user-attachments/assets/7133bb12-b552-4832-bb9b-00ba39fefbd9" />
