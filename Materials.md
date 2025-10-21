@@ -1,3 +1,5 @@
+```Version 10 only```
+
 Materials are customizable blocks you can create and name using the Crucible.
 
 <img width="480" height="252" alt="2025-08-07_16 50 38" src="https://github.com/user-attachments/assets/3a24f5b6-d221-4bd5-9df9-ab3458904ec0" />
