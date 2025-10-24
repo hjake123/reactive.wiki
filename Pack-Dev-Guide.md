@@ -349,7 +349,7 @@ See [[Datapack Materials]] for a full guide to this.
 
 You can use KubeJS in `1.20.1` to add your own custom materials that will exist in every world.
 
-See [[Custom Materials with KubeJS (1.20.1)]] for a full guide to this.
+See [[the relevant subsection|https://github.com/hjake123/reactive/wiki/Custom-Content-with-KubeJS-(1.20.1)#adding-materials]] for a full guide to this.
 
 ## Specifying Material Items
 `Game version 1.21.1 and version 10+ only`
