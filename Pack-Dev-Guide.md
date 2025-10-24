@@ -345,7 +345,14 @@ The Material system in `1.21.1` is fully data driven, allowing you to add your o
 
 See [[Datapack Materials]] for a full guide to this.
 
+`Game version 1.20.1 and version 10+ only`
+
+You can use KubeJS in `1.20.1` to add your own custom materials that will exist in every world.
+
+See [[Custom Materials with KubeJS (1.20.1)]] for a full guide to this.
+
 ## Specifying Material Items
+`Game version 1.21.1 and version 10+ only`
 Material Items can be specified (for example in crafting recipes) using the typical item stack notation, like so:
 ```json
 {
