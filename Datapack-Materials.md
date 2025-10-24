@@ -1,3 +1,5 @@
+```Game version 1.21.1 and Reactive version 10+ only```
+
 The Material system is data-driven, so data packs are able to add new default materials, add new base items for materials, and even customize the formulae that are used when crafting materials.
 
 # Adding Datapack Materials
