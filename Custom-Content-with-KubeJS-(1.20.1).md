@@ -13,6 +13,7 @@ Changes to this number are marked in the changelog for a given version if they h
 | 9.16                        | 2.3                        |
 | 9.17                        | 3.0                        |
 | 9.18                        | 3.1                        |
+| 10.0                        | 3.2                        |
 
 # Adding Powers
 Custom Powers are added to `reactive:power_registry` at startup using `StartupEvents.registry`, like so:
@@ -304,3 +305,60 @@ You can add entries to the Journal of Alchemy by placing page JSON files in the 
 }
 ```
 The important bits here are the `advancement` field, which prevents this entry from unlocking if the player hasn't ever seen the reaction, and the `reactive:reaction` page template, which shows the formula if the player has the "perfect" advancement for the reaction.
+
+# Adding Materials
+`Version 10+ only`
+Built-in Materials (like the Example Material entries I use as placeholders in JEI) are [[Materials]] that exist in every world. KubeJS integration allows you to add your own Materials, for use in builds or even as outputs from the Material Crafting system.
+
+Materials are defined in the server, using `ReactiveEvents.defineMaterials`, like so:
+```js
+ReactiveEvents.defineMaterials(event => {
+    event.builder('hyperlynx:lemon')
+        .defaultName('Lemon Cube')
+        .model('smooth')
+        .color(0xFFFF00)
+        .light(10)
+        .formulaBase('reactive:salt_block')
+        .addFormulaCost("reactive:light", 800)
+        .addFormulaCost("reactive:blaze", 200)
+        .build()
+})
+```
+
+The event uses a builder system similar to the Power and Reaction builders. You may choose any resource location to put within `event.builder()`, but please do not use the `auto` namespace, as that is reserved for automatically created Materials.
+
+Between `builder(ResourceLocation id)` and `build()`, you can call a number of methods to define the properties of the Material:
+- `defaultName(String name)` sets the name the Material will have before anyone discovers it. Omitting this method will allow Players to name the material when they first encounter it.
+- `model(String model_name)` set the model: the texture and sound of the Material. There are nine valid model names:
+    - `"salt"` is the default, and looks like Apprentice Salt Block
+    - `"cracked"` resembles Motion Salt Blocks
+    - `"gel"` has an animated fluid-like texture and can be walked through
+    - `"streaked"` has a busy rough texture
+    - `"smooth"` has a soft texture
+    - `"circles"` has curves that tile into long curved strips with adjacent blocks
+    - `"squares"` resembles Adept Salt Blocks
+    - `"static"` has an animated TV static texture
+    - `"wool"` resembles wool
+- `breakStrength(float strength)` sets how hard the block is to break in Survival
+- `blastResistance(float amount)` sets the blast resistance of the block using the vanilla scale
+- `color(int hex)` sets the tint of the item and block to the 8-bit RGB color provided. Alpha is not supported
+- `enchantPower(float power)` sets how many levels of enchantment power this block contributes when placed near an Enchantment Table
+- `fireSource()` makes this block sustain fires forever like Netherrack
+- `flammability(int rating)` sets the flammability of the block using Minecraft's internal scale from 0 (not flammable) to 300 (maximally flammable)
+- `friction(float friction)` sets the block's "friction" value. This value should usually be between 1 and 0.8
+- `intangible()` makes the block have no collision
+- `light(int light)` sets the light emission from 0 to 15
+- `magmaStep()` makes this block dangerous to walk on like Magma Blocks
+- `redstone(int signal)` sets the redstone signal output of the block
+- `redstoneMelting()` causes this block to, when exposed to redstone, transform into the "gel" model and be able to be moved through
+- `semitangible()` makes the block able to be fallen through while holding shift
+- `selfDefense(float damage)` makes the block attack players that try to break it, doing the specified amount of damage each time
+- `warping()` makes the block teleport occasionally to an adjacent empty space
+
+There are also two methods for creating a "formula" that must be followed to craft the material. If no formula is defined, the material will not be craft-able, and must be obtained through other means, like `/reactive material give`.
+- `formulaBase(ResourceLocation item_id)` sets the base item for this material. Only the four base items defined by the mod are allowed, since this also determines the yield of the crafting process:
+    - "reactive:salt_block"
+    - "reactive:adept_salt_block"
+    - "reactive:creation_salt_block"
+    - "minecraft:wool"
+- `addFormulaCost(String power_id, int cost)` sets the material to cost the given amount of Power. Calling this method multiple times keeps adding new required amounts, and the given power_id may be a built-in Power or one you've defined using KubeJS or Json Things
