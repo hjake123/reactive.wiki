@@ -2,7 +2,7 @@
 
 This mod uses a system very similar to [semantic versioning](https://semver.org/). Version numbers take this form:
 
-## `MC_VERSION-MAJOR.MINOR.PATCH(SUBPATCH)`
+## `MC_VERSION-MAJOR.MINOR.PATCH`
 
 `MC_VERSION` is the version of the game (the 'game version' below) that the mod works with (as in most mods).
 
@@ -12,9 +12,7 @@ The major release version might seem high, since I chose not to reserve it for c
 
 `MINOR` is the minor release version. The minor version is advanced by any change that could impact modpack developers, such as changes to the KubeJS integration system, the config file, the command syntax, or other changes that significantly impact gameplay.
 
-`PATCH` is the patch version. This is advanced by bug fixes and internal changes. This suffix is optional, so if absent assume the `PATCH` version is `.0`.
-
-`SUBPATCH` is a rare letter marking a game version specific patch. This is used to allow the PATCH number to remain in sync between game version releases. If present, consider a version with a letter to be after the same number with no letter, but before all higher numbers.
+`PATCH` is the patch version. This is advanced by bug fixes and internal changes. It may not always be exactly in sync between game versions if one version demands more fixes then the other.
 
 # Before 9.13
 
