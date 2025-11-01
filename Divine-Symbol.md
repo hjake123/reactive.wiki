@@ -17,10 +17,10 @@ Using some [[Power Bottle|Power Bottles]] on the Divine Symbol will 'donate' the
 |---|---|
 | Vital | Full heal. If already full health, does not take the bottle. |
 | Light | Removes invisibility or, if not invisible, grants Glowing. |
-| Warp | If linked bottle was used, teleports you to the bottle's destination without consuming the bottle. Otherwise, no effect. |
+| Warp | Grants "Uncanny Step", which raises your step height to 1.5 blocks. |
 | Mind | Grants "Inspired Reach", which extends your reach by two blocks. |
 | Blaze | Sets you on fire, gives fire resistance, cures frost, and grants "Blazing Rebuke", which makes attackers take fire damage. | 
 
-```Version 9+ only```
+```Version 8 and before only```
 
-The Warp Donation effect has been changed due to the addition of the Rending Plinth. Now donating Warp grants "Uncanny Step", which raises your step height to 1.5 blocks.
+The Warp Donation effect in these versions instead acted as a simplified version of the Rending Plinth (which did not yet exist): if linked bottle was used, teleports you to the bottle's destination without consuming the bottle. Otherwise, no effect.
