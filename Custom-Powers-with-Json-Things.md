@@ -36,7 +36,7 @@ All fields are optional, and will have some default value if left out.
     - `minecraft:water` : Normal water (default)
     - `reactive:magic_water` : Circular shockwaves move in the water
     - `reactive:fast_water` : Normal water, but the animation is faster
-    - `reactive:slow_water` : Normal water, but the animation is slower `1.21.1 only`
+    - `reactive:slow_water` : Normal water, but the animation is slower
     - `reactive:noisy_water` : Water with a static-like effect overlayed onto it
 
 - `bottle` is this power's bottle item. This item will be created if you click the Crucible with a Quartz Bottle while the power is inside. By default, there is no bottle item.
