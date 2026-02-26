@@ -55,4 +55,4 @@ A: At the time of writing, I don't use a Maven or expose a code-level API, so if
 ***
 Q: _I want to talk to you specifically about something!_
 
-A: Sure! My Discord is **hyperlynx**, so send me a message there and I'll help you with anything about the mod when I have time.
+A: Sure! My email is `dev@hyperlynx.dev` -- feel free to contact me!
